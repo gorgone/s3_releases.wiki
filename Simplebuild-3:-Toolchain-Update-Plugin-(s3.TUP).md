@@ -49,7 +49,7 @@ Completely new tool chains can be created in this menu. The functionality is pro
 * `<Back/Exit>` Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
 
 ### Available Cross Toolchain Templates
-* [ar71xx_mips](./../../blob/master/support/crosstool/templates/ar71xx_mips) `ar71xx, mips_24kc Big Endian z.B. tp-link Archer C7`\nmips based, gcc 9.2.0, musl 1.1.19, OpenWrt 18.06
+* [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) `ar71xx, mips_24kc Big Endian z.B. tp-link Archer C7`\nmips based, gcc 9.2.0, musl 1.1.19, OpenWrt 18.06
 * [ath79_mips](./../../blob/master/support/crosstool/templates/ath79_mips) `ath79, mips_24kc Big Endian z.B. tp-link Archer C7` mips based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07
 * [dream_aarch64](./../../blob/master/support/crosstool/templates/dream_aarch64) `Dreambox ONE|TWO` aarch64 based, gcc 9.2.0, Glibc 2.25
 * [dream_arm](./../../blob/master/support/crosstool/templates/dream_arm) `Dreambox DM9x0 UHD` arm based, gcc 9.2.0, Glibc 2.23
