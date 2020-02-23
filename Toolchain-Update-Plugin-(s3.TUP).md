@@ -1,5 +1,5 @@
 ### Purpose and functionality
-* Install or update libraries such as OpenSSL, libusb, PCSC-Lite, zlib etc. in cross toolchains from simplebuild3
+* Install or update libraries such as OpenSSL, libusb, PCSC-Lite, zlib etc. in cross toolchains from simplebuild3 (extendable via flexible configuration file)
 * Copy, duplicate and backup of cross toolchains
 * Creation of new cross toolchains based on [crosstool-NG](https://crosstool-ng.github.io/)
 
