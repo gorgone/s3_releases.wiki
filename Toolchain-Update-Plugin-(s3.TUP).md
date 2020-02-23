@@ -1,61 +1,61 @@
 ### Prerequisites
-`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils`
+_**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils`**_
 
 ### Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via the s3 main menu (TCUPDATE).
 
 ### Start via commandline
 The following functions are available directly via the command line and can be used in own scripts to automate the creation and update of cross toolchains:
-* `./s3 tcupdate`
+* _**`./s3 tcupdate`**_
 Opens the menu to select an already installed toolchain (Toolchain Menu).
-* `./s3 tcupdate TOOLCHAIN-NAME LIBRARY-KEY-1,LIBRARY-KEY-2,LIBRARY-KEY-n`
+* _**`./s3 tcupdate TOOLCHAIN-NAME LIBRARY-KEY-1,LIBRARY-KEY-2,LIBRARY-KEY-n`**_
 Opens the menu to select the libraries to be updated / installed in the specified toolchain (Library Update Menu). If one or more library keys are specified, the toolchain is updated immediately without opening the menu.
-* `./s3 tcupdate -b TOOLCHAIN-NAME` or 
-`./s3 tcupdate --backup TOOLCHAIN-NAME`
+* _**`./s3 tcupdate -b TOOLCHAIN-NAME`**_ or 
+_**`./s3 tcupdate --backup TOOLCHAIN-NAME`**_
 Backup of the specified toolchain. A tar.xz archive is created in the s3 downloads folder, which can be restored via `./s3 tcrepair`.
-* `./s3 tcupdate -c TEMPLATE-NAME` or
-`./s3 tcupdate --create TEMPLATE-NAME`
+* _**`./s3 tcupdate -c TEMPLATE-NAME`**_ or
+_**`./s3 tcupdate --create TEMPLATE-NAME`**_
 Opens the menu for selecting a new toolchain to be created (Cross Toolchain Template Menu). If the name of an existing toolchain template is specified, the toolchain is created immediately without opening the menu.
-* `./s3 tcupdate -d TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME` or
-`./s3 tcupdate --duplicate TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`
+* _**`./s3 tcupdate -d TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_ or
+_**`./s3 tcupdate --duplicate TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_
 Create a copy of the specified toolchain. A tar.xz archive is created in the s3 downloads folder and restored under the new toolchain name.
-* `./s3 tcupdate -r` or
-`./s3 tcupdate --reset`
+* _**`./s3 tcupdate -r`**_ or
+_**`./s3 tcupdate --reset`**_
 Recreates the configuration file plugin_update_toolchain.config.
-* `./s3 tcupdate -s` or
-`./s3 tcupdate --setup`
+* _**`./s3 tcupdate -s`**_ or
+_**`./s3 tcupdate --setup`**_
 Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
 
 ### Configuration file
-Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using `./s3 tcupdate -r` or `./s3 tcupdate --reset`. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
+Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
 
 ### Toolchain Menu
 The toolchains already installed in s3 are listed here. The toolchains created with [crosstool-NG](https://crosstool-ng.github.io/) show the creation time at the end of the description in green letters.
-* `<Update>` Opens the "Library Update Menu" for the selected toolchain.
-* `<Backup>` A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via `./s3 tcrepair`.
-* `<Create>` Opens the "Cross Toolchain Template Menu".
-* `<Exit>` Exits the plugin.
+* **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
+* **`<Backup>`** A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_.
+* **`<Create>`** Opens the "Cross Toolchain Template Menu".
+* **`<Exit>`** Exits the plugin.
 
 ### Library Update Menu
 The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected. The version is compared in the NEW / CURRENT columns.
-* `<Start>` Starts the process of compiling and installing the libraries in the selected toolchain.
-* `<Info>` Displays detailed information about the toolchain and configuration of the selected library.
-* `<Back/Exit>` Closes the "Library Update Menu" and opens the previous one or exits the plugin.
+* **`<Start>`** Starts the process of compiling and installing the libraries in the selected toolchain.
+* **`<Info>`** Displays detailed information about the toolchain and configuration of the selected library.
+* **`<Back/Exit>`** Closes the "Library Update Menu" and opens the previous one or exits the plugin.
 
 ### Cross Toolchain Template Menu
 Completely new tool chains can be created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/) toolchain generator. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/) in order to create new toolchains for s3. Toolchains based on these templates have already been tested and work for the various systems. **Please make sure that s3 is not executed as root or via sudo. This is not necessary and involves some security risks!** If there are reasons to run as root, the option CTNG_BUILD_AS_ROOT="1" must be set in the configuration file.
-* `<Start>` Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via `./s3 tcrepair`. **Please pay attention to the note on red colored templates.** They have the same name as already installed toolchains and will be **overwritten** when compiling.
-* `<Setup>` Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
-* `<Back/Exit>` Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
+* **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the same name as already installed toolchains and will be **overwritten** when compiling.
+* **`<Setup>`** Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
+* **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
 
 ### Available Cross Toolchain Templates
-* [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) `ar71xx, mips_24kc Big Endian z.B. tp-link Archer C7`\nmips based, gcc 9.2.0, musl 1.1.19, OpenWrt 18.06
-* [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) `ath79, mips_24kc Big Endian z.B. tp-link Archer C7` mips based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07
-* [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) `Dreambox ONE|TWO` aarch64 based, gcc 9.2.0, Glibc 2.25
-* [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) `Dreambox DM9x0 UHD` arm based, gcc 9.2.0, Glibc 2.23
-* [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) `Dreambox 500 HD|52x|8x0 HD|70x0 HD` mipsel based, gcc 9.2.0, Glibc 2.24
-* [ds126play_armv7](./../blob/master/support/crosstool/templates/ds126play_armv7) `Synology DS216play` armv7-a+fp based, gcc 9.2.0, Glibc 2.23
-* [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) `Raspberry Pi Zero W|WH, 1 Model A|A+|B|B+`	armv6 based, gcc 9.2.0, Glibc 2.30
-* [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) `Raspberry Pi 2 Model B`	armv7 based, gcc 9.2.0, Glibc 2.30
-* [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) `Raspberry Pi 2 Model B v1.2, 3 Modell A+|B|B+, 4 Model B`	armv8 based, gcc 9.2.0, Glibc 2.30
-* [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) `Vu+ Zero|Uno|Duo|Solo|Ultimo 4K` arm based, gcc 9.2.0, Glibc 2.23
+* [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) **`ar71xx, mips_24kc Big Endian z.B. tp-link Archer C7`** mips based, gcc 9.2.0, musl 1.1.19, OpenWrt 18.06
+* [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) **`ath79, mips_24kc Big Endian z.B. tp-link Archer C7`** mips based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07
+* [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) **`Dreambox ONE|TWO`** aarch64 based, gcc 9.2.0, Glibc 2.25
+* [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) **`Dreambox DM9x0 UHD`** arm based, gcc 9.2.0, Glibc 2.23
+* [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) **`Dreambox 500 HD|52x|8x0 HD|70x0 HD`** mipsel based, gcc 9.2.0, Glibc 2.24
+* [ds126play_armv7](./../blob/master/support/crosstool/templates/ds126play_armv7) **`Synology DiskStation DS216play`** armv7-a+fp based, gcc 9.2.0, Glibc 2.23
+* [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) **`Raspberry Pi Zero W|WH, 1 Model A|A+|B|B+`**	armv6 based, gcc 9.2.0, Glibc 2.30
+* [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) **`Raspberry Pi 2 Model B`** armv7 based, gcc 9.2.0, Glibc 2.30
+* [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) **`Raspberry Pi 2 Model B v1.2, 3 Modell A+|B|B+, 4 Model B`** armv8 based, gcc 9.2.0, Glibc 2.30
+* [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) **`Vu+ Zero|Uno|Duo|Solo|Ultimo 4K`** arm based, gcc 9.2.0, Glibc 2.23
