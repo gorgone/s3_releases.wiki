@@ -21,6 +21,8 @@ Backup of the specified toolchain. A tar.xz archive is created in the s3 downloa
 * _**`./s3 tcupdate -c TEMPLATE-NAME`**_ or
 _**`./s3 tcupdate --create TEMPLATE-NAME`**_
 Opens the menu for selecting a new toolchain to be created (Cross Toolchain Template Menu). If the name of an existing toolchain template is specified, the toolchain is created immediately without opening the menu.
+* _**`./s3 tcupdate -ctng TEMPLATE-NAME`**_
+Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. 
 * _**`./s3 tcupdate -d TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_ or
 _**`./s3 tcupdate --duplicate TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_
 Create a copy of the specified toolchain. A tar.xz archive is created in the s3 downloads folder and restored under the new toolchain name.
