@@ -63,7 +63,7 @@ Completely new toolchains can be created in this menu. The functionality is prov
 * [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) **`Dreambox DM9x0 UHD`** arm based, gcc 9.2.0, Glibc 2.23
 * [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) **`Dreambox 500 HD|52x|8x0 HD|70x0 HD`** mipsel based, gcc 9.2.0, Glibc 2.24
 * [ds126play_armv7](./../blob/master/support/crosstool/templates/ds126play_armv7) **`Synology DiskStation DS216play`** armv7-a+fp based, gcc 9.2.0, Glibc 2.23
-* [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) **`OpenWrt 19.07 mpc85xx,Freescale MPC85xx BE devices`** powerpc based, gcc 9.2.0, musl 1.1.24
+* [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) **`mpc85xx,Freescale MPC85xx Big Endian z.B. tp-link TL-WDR4900`** powerpc based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07
 * [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) **`OpenEmbedded 2.0 STBs`** mipsel based, gcc 9.2.0, Glibc 2.19
 * [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) **`Raspberry Pi Zero W|WH, 1 Model A|A+|B|B+`**	armv6 based, gcc 9.2.0, Glibc 2.30
 * [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) **`Raspberry Pi 2 Model B`** armv7 based, gcc 9.2.0, Glibc 2.30
