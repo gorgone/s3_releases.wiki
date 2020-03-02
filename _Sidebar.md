@@ -1,5 +1,5 @@
 [**SIMPLEBUILD3**](Home)
-- [about simblebuild3](About-simplebuild3)
+- [About](About-simplebuild3)
 
 [**Community**](Community-Overview)
 - [ToDo 1](.)
