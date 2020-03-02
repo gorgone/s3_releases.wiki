@@ -4,7 +4,7 @@
 
 ### file location: `/opt/s3_releases/support/toolchains.cfg/{TOOLCHAIN_NAME}`
 
-| Option<br/>Sample     | Description                     |
+| **Option**<br/>`Sample`     | Description                     |
 |-----------------------|---------------------------------|
 | **_toolchainname**<br/>`_toolchainname="mipsel";` | Name of the corresponding cross toolchain in the s3's toolchain folder. The name of the cross toolchain configuration file and the cross toolchain name should match. |
 | **_description**<br/>`_description="Dreambox & VU+ (OE 1.6)";` | Cross toolchain description used in simplebuild menus. |
