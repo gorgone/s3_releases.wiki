@@ -1,6 +1,6 @@
-[**SIMPLEBUILD3**](Home) » [**Setup Guide**](s3_setup_toc)
+[**SIMPLEBUILD3**](Home) » [**Setup Guide**](setup_overview)
 
-- [Getting Started](s3_setup)
+- [ToDo 1](.)
 - [ToDo 2](.)
 - [ToDo 3](.)
 - [ToDo 4](.)
