@@ -7,7 +7,7 @@
 - 1 [Overview](#overview)
 - 2 [Getting started](Setup-Overview)
 - 3 [GUI](.)
-- 4 [Commandline Interface](.)
+- 4 [Commandline](.)
 - 5 [Plugins](Plugins-Overview)
   - 5.1 [ssh Editor Plugin](ssh-Editor-Plugin)
   - 5.2 [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
@@ -22,3 +22,7 @@
   - 6.8 [patch.url](Configuration-File-patch.url)
   - 6.9 [config.sh.master](Configuration-File-config.sh.master)
   - 6.10 [Makefile.master](Configuration-File-Makefile.master)
+
+<a name="overview" />
+
+## 1. Overview
