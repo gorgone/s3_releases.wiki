@@ -6,8 +6,9 @@
 ### Prerequisites
 _**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils`**_
 
-### Start via simplebuild3 menu
-Since version 0.10.0 the plugin can be started up via the s3 main menu (TCUPDATE).
+## Start via simplebuild3 menu
+Since version 0.10.0 the plugin can be started up via some s3 menus.
+### s3 menu
 ![s3 menu](./s3/plugins/images/s3_menu.png)
 ![s3 toolchain menu](./s3/plugins/images/s3_toolchain_menu.png)
 ![s3 build menu](./s3/plugins/images/s3_build_menu.png)
