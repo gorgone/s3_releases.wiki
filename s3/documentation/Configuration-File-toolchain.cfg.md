@@ -2,7 +2,7 @@
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Configuration-Files**](Configuration-Files-Overview) » [**toolchain.cfg**](Configuration-File-toolchain.cfg)
 
-### file location: `/opt/s3_releases/support/toolchains.cfg/[TOOLCHAIN_NAME]`
+### file location: `/opt/s3_releases/support/toolchains.cfg/{TOOLCHAIN_NAME}`
 
 _toolchainname			* Name of the corresponding cross toolchain in the s3's toolchain folder. The name of the cross toolchain configuration file and the cross toolchain name should match.
 _description			* Cross toolchain description used in simplebuild menus
