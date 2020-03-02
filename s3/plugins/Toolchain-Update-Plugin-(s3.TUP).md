@@ -56,13 +56,15 @@ The toolchains already installed in s3 are listed here. The toolchains created w
 ## Library Update Menu
 The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected. The version is compared in the NEW / CURRENT columns.
 
-![s3tup library menu](./s3/plugins/images/s3tup_library_menu.png)
+![s3tup library update menu](./s3/plugins/images/s3tup_library_menu.png)
 * **`<Start>`** Starts the process of compiling and installing the libraries in the selected toolchain.
 * **`<Back/Exit>`** Closes the "Library Update Menu" and opens the previous one or exits the plugin.
 * **`<Info>`** Displays detailed information about the toolchain and configuration of the selected library.
 
 ## Cross Toolchain Template Menu
 Completely new toolchains can be created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/) toolchain generator. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/) in order to create new toolchains for s3. Toolchains based on these templates have already been tested and work for different systems. **Please make sure that s3 is not executed as root or via sudo. This is not necessary and involves some security risks!** If there are reasons to run as root, the option CTNG_BUILD_AS_ROOT="1" must be set in the configuration file.
+
+![s3tup cross toolchain template menu](./s3/plugins/images/s3tup_template_menu.png)
 * **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling.
 * **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
 * **`<Setup>`** Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
