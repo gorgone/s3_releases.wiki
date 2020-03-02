@@ -8,11 +8,11 @@ _**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf h
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
-### s3 Main Menu
-![s3 menu](./s3/plugins/images/s3_menu.png)
-### s3 Toolchain Menu
+### Main menu
+![s3 main menu](./s3/plugins/images/s3_main_menu.png)
+### s3 Toolchain menu
 ![s3 toolchain menu](./s3/plugins/images/s3_toolchain_menu.png)
-### s3 Build Menu
+### s3 Build menu
 ![s3 build menu](./s3/plugins/images/s3_build_menu.png)
 
 ## Start via commandline
