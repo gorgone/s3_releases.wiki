@@ -1,4 +1,4 @@
-[**SIMPLEBUILD3**](Home) » [**Community**](s3_community_toc)
+[**SIMPLEBUILD3**](Home) » [**Community**](community_overview)
 
 - [ToDo 1](.)
 - [ToDo 2](.)
