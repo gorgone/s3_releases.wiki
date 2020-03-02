@@ -6,7 +6,7 @@
 
 | Option                | Description                     | Sample                    |
 |-----------------------|---------------------------------|-------------------------------|
-| _toolchainname        | 			* Name of the corresponding cross toolchain in the s3's toolchain folder. The name of the cross toolchain configuration file and the cross toolchain name should match. | |
+| _toolchainname        | 			* Name of the corresponding cross toolchain in the s3's toolchain folder. The name of the cross toolchain configuration file and the cross toolchain name should match. | _toolchainname="mipsel"; |
 | _description          | 			* Cross toolchain description used in simplebuild menus | |
 | _compiler             | 				* File name of the cross toolchains gcc compiler binary file without the ending gcc (e.g. arm-newnigma2-linux-gnueabihf-) | |
 | _sysroot | 				* Relative path of the cross toolchain sysroot folder. | |
