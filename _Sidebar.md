@@ -1,5 +1,4 @@
-**SIMPLEBUILD3** 
-- [Home](.)
+[**SIMPLEBUILD3**](Home)
 - [About simblebuild3](s3-about)
 
 **Community**  
@@ -9,7 +8,7 @@
 - [ToDo 4](.)
 
 **Setup Guide**
-- [Getting Started](s3_getting_started)
+- [Setup](s3_setup)
 - [ToDo 2](.)
 - [ToDo 3](.)
 
