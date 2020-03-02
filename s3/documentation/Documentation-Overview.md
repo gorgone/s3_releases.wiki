@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) » [**simplebuild3 DOCUMENTATION**](Documentation-Overview)
+[**HOME**](Home) » [**Documentation**](Documentation-Overview)
 
 ## Contents
 
