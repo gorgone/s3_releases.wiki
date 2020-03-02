@@ -45,6 +45,7 @@ Many parameters of the plugin can be changed via the configuration file. All par
 
 ## Toolchain Menu
 The toolchains already installed in s3 are listed here. The toolchains created with [crosstool-NG](https://crosstool-ng.github.io/) show the creation time at the end of the description in green letters.
+![s3tup toolchain menu](./s3/plugins/images/s3tup_toolchain_menu.png)
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
 * **`<Exit>`** Exits the plugin.
 * **`<Create>`** Opens the "Cross Toolchain Template Menu".
