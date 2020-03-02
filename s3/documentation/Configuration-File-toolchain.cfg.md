@@ -2,7 +2,7 @@
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Configuration-Files**](Configuration-Files-Overview) » [**toolchain.cfg**](Configuration-File-toolchain.cfg)
 
-### file location: `/opt/s3_releases/support/toolchains.cfg/{TOOLCHAIN_NAME}`
+### `/opt/s3_releases/support/toolchains.cfg/{TOOLCHAIN_NAME}`
 
 | **Option**<br/>`Sample`     | Description                     |
 |-----------------------|---------------------------------|
