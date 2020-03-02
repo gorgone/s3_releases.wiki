@@ -8,7 +8,7 @@ _**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf h
 
 ### Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via the s3 main menu (TCUPDATE).
-![s3 menu](/s3/plugins/images/s3_menu.png)
+![s3 menu](./s3/plugins/images/s3_menu.png)
 
 ### Start via commandline
 The following functions are available directly via the command line and can be used in own scripts to automate the creation and update of cross toolchains:
