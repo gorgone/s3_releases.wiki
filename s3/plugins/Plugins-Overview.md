@@ -1,5 +1,5 @@
 <a name="top" />
 
-[**HOME**](Home) » [**simplebuild3 DOCUMENTATION**](Documentation-Overview) » [**Plugins**](Plugins-Overview)
+[**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Plugins**](Plugins-Overview)
 
 plugins overview

@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) » [**simplebuild3 DOCUMENTATION**](Documentation-Overview) » [**Plugins**](Plugins-Overview) » [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
+[**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Plugins**](Plugins-Overview) » [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
 
 *This page refers to version **0.11.0** of the Toolchain Update Plugin (s3.TUP).*
 
