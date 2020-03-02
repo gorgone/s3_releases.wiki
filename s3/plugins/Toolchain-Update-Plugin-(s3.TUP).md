@@ -4,8 +4,9 @@
 * Creation of new cross toolchains based on [crosstool-NG](https://crosstool-ng.github.io/)
 
 ## Prerequisites
-![s3tup required packages](./s3/plugins/images/s3tup_install_packages.png)
 _**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils`**_
+
+![s3tup required packages](./s3/plugins/images/s3tup_install_packages.png)
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
@@ -45,6 +46,7 @@ Many parameters of the plugin can be changed via the configuration file. All par
 
 ## Toolchain Menu
 The toolchains already installed in s3 are listed here. The toolchains created with [crosstool-NG](https://crosstool-ng.github.io/) show the creation time at the end of the description in green letters.
+
 ![s3tup toolchain menu](./s3/plugins/images/s3tup_toolchain_menu.png)
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
 * **`<Exit>`** Exits the plugin.
@@ -52,7 +54,7 @@ The toolchains already installed in s3 are listed here. The toolchains created w
 * **`<Backup>`** A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_.
 
 ## Library Update Menu
-The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected. The version is compared in the NEW + CURRENT columns.
+The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected. The version is compared in the NEW / CURRENT columns.
 
 ![s3tup library menu](./s3/plugins/images/s3tup_library_menu.png)
 * **`<Start>`** Starts the process of compiling and installing the libraries in the selected toolchain.
