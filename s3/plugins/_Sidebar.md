@@ -1,4 +1,4 @@
 [**SIMPLEBUILD3**](Home) » [**Plugins**](Plugins-Overview)
 
-- [ssh Editor Plugin](s3_ssh_editor_plugin)
+- [ssh Editor Plugin](ssh-editor-plugin)
 - [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
