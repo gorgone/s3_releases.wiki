@@ -9,7 +9,7 @@
 - [ToDo 4](.)
 
 **Setup Guide**
-- [ToDo 1](.)
+- [Getting Started](s3_getting_started)
 - [ToDo 2](.)
 - [ToDo 3](.)
 
