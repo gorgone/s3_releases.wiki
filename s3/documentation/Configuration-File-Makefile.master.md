@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Configuration-Files**](Documentation-Overview) » [**Makefile.master**](Configuration-File-Makefile.master)
+[**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Configuration-Files**](Configuration-Files-Overview) » [**Makefile.master**](Configuration-File-Makefile.master)
 
 ## Contents
 

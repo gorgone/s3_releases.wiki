@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Configuration-Files**](Documentation-Overview) » [**max_cpus**](Configuration-File-max_cpus)
+[**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Configuration-Files**](Configuration-Files-Overview) » [**max_cpus**](Configuration-File-max_cpus)
 
 ## Contents
 
