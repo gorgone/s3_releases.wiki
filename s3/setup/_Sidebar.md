@@ -1,4 +1,4 @@
-[**SIMPLEBUILD3**](Home) » [**Setup Guide**](Setup-Overview)
+[**SIMPLEBUILD3**](Home) » [**Documentation**](Documentation-Overview) » [**Getting started**](Setup-Overview)
 
 - [ToDo 1](.)
 - [ToDo 2](.)
