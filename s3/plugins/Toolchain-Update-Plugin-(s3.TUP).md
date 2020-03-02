@@ -52,7 +52,8 @@ The toolchains already installed in s3 are listed here. The toolchains created w
 * **`<Backup>`** A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_.
 
 ## Library Update Menu
-The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected. The version is compared in the NEW / CURRENT columns.
+The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected.
+The version is compared in the NEW / CURRENT columns.
 ![s3tup library menu](./s3/plugins/images/s3tup_library_menu.png)
 * **`<Start>`** Starts the process of compiling and installing the libraries in the selected toolchain.
 * **`<Back/Exit>`** Closes the "Library Update Menu" and opens the previous one or exits the plugin.
