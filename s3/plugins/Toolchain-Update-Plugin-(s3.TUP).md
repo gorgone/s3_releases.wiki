@@ -1,19 +1,21 @@
-### Purpose and functionality
+## Purpose and functionality
 * Install or update libraries such as OpenSSL, libusb, PCSC-Lite, zlib etc. in cross toolchains from simplebuild3 (extendable via flexible configuration file)
 * Copy, duplicate and backup of cross toolchains
 * Creation of new cross toolchains based on [crosstool-NG](https://crosstool-ng.github.io/)
 
-### Prerequisites
+## Prerequisites
 _**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils`**_
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
-### s3 menu
+### s3 Main Menu
 ![s3 menu](./s3/plugins/images/s3_menu.png)
+### s3 Toolchain Menu
 ![s3 toolchain menu](./s3/plugins/images/s3_toolchain_menu.png)
+### s3 Build Menu
 ![s3 build menu](./s3/plugins/images/s3_build_menu.png)
 
-### Start via commandline
+## Start via commandline
 The following functions are available directly via the command line and can be used in own scripts to automate the creation and update of cross toolchains:
 * _**`./s3 tcupdate`**_
 Opens the menu to select an already installed toolchain (Toolchain Menu).
@@ -37,30 +39,30 @@ Recreates the configuration file plugin_update_toolchain.config.
 _**`./s3 tcupdate --setup`**_
 Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
 
-### Configuration file
+## Configuration file
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
 
-### Toolchain Menu
+## Toolchain Menu
 The toolchains already installed in s3 are listed here. The toolchains created with [crosstool-NG](https://crosstool-ng.github.io/) show the creation time at the end of the description in green letters.
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
 * **`<Exit>`** Exits the plugin.
 * **`<Create>`** Opens the "Cross Toolchain Template Menu".
 * **`<Backup>`** A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_.
 
-### Library Update Menu
+## Library Update Menu
 The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected. The version is compared in the NEW / CURRENT columns.
 * **`<Start>`** Starts the process of compiling and installing the libraries in the selected toolchain.
 * **`<Back/Exit>`** Closes the "Library Update Menu" and opens the previous one or exits the plugin.
 * **`<Info>`** Displays detailed information about the toolchain and configuration of the selected library.
 
-### Cross Toolchain Template Menu
+## Cross Toolchain Template Menu
 Completely new toolchains can be created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/) toolchain generator. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/) in order to create new toolchains for s3. Toolchains based on these templates have already been tested and work for different systems. **Please make sure that s3 is not executed as root or via sudo. This is not necessary and involves some security risks!** If there are reasons to run as root, the option CTNG_BUILD_AS_ROOT="1" must be set in the configuration file.
 * **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling.
 * **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
 * **`<Setup>`** Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
 * **`<Edit>`** Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
-### Available Cross Toolchain Templates
+## Available Cross Toolchain Templates
 * [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** mips based, gcc 9.2.0, musl 1.1.19, OpenWrt 18.06
 * [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** mips based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07
 * [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) **`Dreambox ONE|TWO`** aarch64 based, gcc 9.2.0, Glibc 2.25
