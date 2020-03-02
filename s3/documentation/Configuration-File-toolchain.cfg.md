@@ -6,7 +6,7 @@
 
 | Option                | Description                     | Sample                    |
 |-----------------------|---------------------------------|-------------------------------|
-| _toolchainname        | 			* Name of the corresponding cross toolchain in the s3's toolchain folder. The name of the cross toolchain configuration file and the cross toolchain name should match. | _toolchainname="mipsel"; |
+| _toolchainname        | 			* Name of the corresponding cross toolchain in the s3's toolchain folder. The name of the cross toolchain configuration file and the cross toolchain name should match. | `_toolchainname="mipsel";` |
 | _description          | 			* Cross toolchain description used in simplebuild menus. | _description="Dreambox & VU+ (OE 1.6)"; |
 | _compiler             | 				* File name of the cross toolchains gcc compiler binary file without the ending gcc. | _compiler="mipsel-unknown-linux-gnu-"; |
 | _sysroot | 				* Relative path of the cross toolchain sysroot folder. | _sysroot="mipsel-unknown-linux-gnu/sys-root/usr"; |
