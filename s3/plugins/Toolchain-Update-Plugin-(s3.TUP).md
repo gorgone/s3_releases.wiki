@@ -5,6 +5,7 @@
 
 ## Prerequisites
 _**`apt install autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils`**_
+![s3tup required packages](./s3/plugins/images/s3tup_install_packages.png)
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
