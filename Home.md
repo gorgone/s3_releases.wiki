@@ -6,7 +6,7 @@ This wiki is the main source of documentation for **users** and **developers** w
 
 | About simplebuild3             | Community              | Setup Guide          | Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[/images/about.png]] | [[/images/community.png]] | [[/images/setup.png]] | [[/images/dukumentation.png]] |
+| [[/images/about.png]] | [[/images/community.png]] | [[/images/setup.png]] | [[/images/doku.png]] |
 | [About simplebuild3](s3-about) | [Community](s3-community)       | [Setup Guide](s3_setup) | [Documentation](s3-documentation)|
 | Introducing simplebuild3 - why we built it and what it does | About the open-source project, the community and how to contribute | A step-by-step setup guide to get simplebuild3 running | Detailed documentation on simplebuild3 and its modules and plugins |
 
