@@ -10,7 +10,7 @@
 | _description          | 			* Cross toolchain description used in simplebuild menus. | `_description="Dreambox & VU+ (OE 1.6)";` |
 | _compiler             | 				* File name of the cross toolchains gcc compiler binary file without the ending gcc. | `_compiler="mipsel-unknown-linux-gnu-";` |
 | _sysroot | 				* Relative path of the cross toolchain sysroot folder. | `_sysroot="mipsel-unknown-linux-gnu/sys-root/usr";` |
-| _libsearchdir         | 			* Additional library search directory for the gcc compiler to search for required libraries during the build process | `_libsearchdir="/lib";` |
+| _libsearchdir \n (currently not used)         | 			* Additional library search directory for the gcc compiler to search for required libraries during the build process | `_libsearchdir="/lib";` |
 | _stagingdir           | 				* Indicates (0\|1) whether the cross toolchain needs the additional environment variable STAGING_DIR is set when building or not. If _stagingdir="1", s3 sets the STAGING_DIR automatically during build process. | |
 | _self_build           | 				* Indicates (0\|1) whether the cross toolchain was created on the build computer or not. This variable is automatically set up in the toolchain configuration file, e.g. by the s3TUP plugin after creating a new cross toolchain. | |
 default_use             		* Standard build configuration variables for oscam used by this cross toolchain. | |
