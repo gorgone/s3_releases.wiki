@@ -83,15 +83,15 @@ Completely new toolchains can be created in this menu. The functionality is prov
 |----------------------------|---------------------------------|-------------------------------|
 | [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) | **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips based, gcc 9.2.0, musl 1.1.19, OpenWrt 18.06 |
 | [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) | **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07 |
-| [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) | **`Dreambox ONE/TWO`** | aarch64 based, gcc 9.2.0, Glibc 2.25 |
+| [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) | **`Dreambox ONE\|TWO`** | aarch64 based, gcc 9.2.0, Glibc 2.25 |
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) | **`Dreambox DM9x0 UHD`** | arm based, gcc 9.2.0, Glibc 2.23 |
-| [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) | **`Dreambox 500 HD/52x/8x0 HD/70x0 HD`** | mipsel based, gcc 9.2.0, Glibc 2.24 |
+| [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) | **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mipsel based, gcc 9.2.0, Glibc 2.24 |
 | [ds126play_armv7](./../blob/master/support/crosstool/templates/ds126play_armv7) | **`Synology DiskStation DS216play`** | armv7-a+fp based, gcc 9.2.0, Glibc 2.23 |
 | [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) | **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07 |
 | [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) | **`OpenEmbedded 2.0 STBs`** | mipsel based, gcc 9.2.0, Glibc 2.19 |
-| [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) | **`Raspberry Pi Zero W/WH, 1 Model A/A+/B/B+`**	| armv6 based, gcc 9.2.0, Glibc 2.30 |
+| [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) | **`Raspberry Pi Zero W\|WH, 1 Model A/A+/B/B+`**	| armv6 based, gcc 9.2.0, Glibc 2.30 |
 | [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) | **`Raspberry Pi 2 Model B`** | armv7 based, gcc 9.2.0, Glibc 2.30 |
-| [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) | **`Raspberry Pi 2 Model B v1.2, 3 Modell A+/B/B+, 4 Model B`** | armv8 based, gcc 9.2.0, Glibc 2.30 |
-| [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) | **`Vu+ Zero/Uno/Duo/Solo/Ultimo 4K`** | arm based, gcc 9.2.0, Glibc 2.23 |
+| [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) | **`Raspberry Pi 2 Model B v1.2, 3 Modell A+\|B\|B+, 4 Model B`** | armv8 based, gcc 9.2.0, Glibc 2.30 |
+| [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) | **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | arm based, gcc 9.2.0, Glibc 2.23 |
 
 [Back to top](#top)
