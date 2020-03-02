@@ -1,4 +1,4 @@
-[[Home]] *|* [[About|s3-about]] *|*
-[[Community|s3-community]] *|*
-[[Setup Guide|s3_setup]] *|*
-[[Documentation|s3-documentation]] *|* Copyright &copy; 2013-2020 Gorgone [[terms of use|s3-terms-and-conditions]].
+[[Home]] *|* [[About|About-simplebuild3]] *|*
+[[Community|community-overview]] *|*
+[[Setup Guide|setup-overview]] *|*
+[[Documentation|documentation-overview]] *|* Copyright &copy; 2013-2020 Gorgone [[terms of use|terms-and-conditions]].
