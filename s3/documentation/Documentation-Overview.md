@@ -12,3 +12,4 @@
   - 5.1 [ssh Editor Plugin](ssh-Editor-Plugin)
   - 5.2 [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
 - 6 [Configuration Files](.)
+  - 6.1 [simplebuild.config](Configuration-Files-simplebuild.config)
