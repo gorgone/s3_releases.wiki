@@ -49,7 +49,7 @@ The toolchains already installed in s3 are listed here. The toolchains created w
 
 ![s3tup toolchain menu](./s3/plugins/images/s3tup_toolchain_menu.png)
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
-* **`<Exit>`** Exits the plugin.
+* **`<Back/Exit>`** Exits the plugin.
 * **`<Create>`** Opens the "Cross Toolchain Template Menu".
 * **`<Backup>`** A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_.
 
