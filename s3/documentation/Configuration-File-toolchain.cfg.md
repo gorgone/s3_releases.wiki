@@ -18,7 +18,7 @@ default_use | Standard build configuration variables for oscam used by this cros
 | _oscamconfdir_custom | Custom configuration directory where oscam expects its configuration files. | _oscamconfdir_custom=""; |
 | _toolchainfilename | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. | _toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6"; |
 | _md5sum | MD5 sum and name of the cross toolchain archive downloaded and saved in the in the s3's downloads folder. | _md5sum="09cfbf19e4f4e7c1a2c033dd12a09b4a  Toolchain-MIPS-Tuxbox-OE1.6_s_u_p.tar.xz"; |
-| _tc_info | Extended information about the cross toolchain. This info is displayed in simplebuild menus. | _tc_info="\n      !!! Dreambox & VU+ (OE 1.6) !!!\n<br/>     this toolchain is compatible with\n<br/>\n<br/>Dreambox: dm500,dm800,500HD,800HD,800SE,7020HD,<br/>          7025,8000\n<br/>VU+     : Zero,Solo²,SoloSE,SoloSE(V2),Duo,Duo²";` |
+| _tc_info | Extended information about the cross toolchain. This info is displayed in simplebuild menus. | _tc_info="\n      !!! Dreambox & VU+ (OE 1.6) !!!\n<br/>     this toolchain is compatible with\n<br/>\n<br/>Dreambox: dm500,dm800,500HD,800HD,800SE,7020HD,<br/>          7025,8000\n<br/>VU+     : Zero,Solo²,SoloSE,SoloSE(V2),Duo,Duo²"; |
 | _tc_infolines | Number of lines of the cross toolchain information in _tc_info. | `_tc_infolines="6"; |
 
 [Back to top](#top)
