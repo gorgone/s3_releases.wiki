@@ -24,7 +24,7 @@ Since version 0.10.0 the plugin can be started up via some s3 menus.
 ![s3 toolchain menu](./s3/plugins/images/s3_toolchain_menu.png)
 ### s3 Build menu
 ![s3 build menu](./s3/plugins/images/s3_build_menu.png)
-<a name="commandline" />
+
 ## Start via commandline
 The following functions are available directly via the command line and can be used in own scripts to automate the creation and update of cross toolchains:
 * _**`./s3 tcupdate`**_
