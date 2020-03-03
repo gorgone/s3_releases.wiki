@@ -1,4 +1,5 @@
 <a name="top" />
+[[/images/documentation.png]]
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview)
 
