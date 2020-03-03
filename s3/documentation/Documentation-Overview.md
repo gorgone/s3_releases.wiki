@@ -1,7 +1,6 @@
 <a name="top" />
-[[/images/documentation.png]]
 
-[**HOME**](Home) » [**Documentation**](Documentation-Overview)
+[**HOME**](Home) » [**Documentation**](Documentation-Overview)<p align="right">[[/images/documentation.png]]</p>
 
 ## Contents
 
