@@ -2,7 +2,7 @@
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview)
 
-## Contents
+## Contents <p align="right">[[/images/documentation.png]]</p>
 
 - 1 [Overview](#overview)
 - 2 [Getting started](Setup-Overview)
