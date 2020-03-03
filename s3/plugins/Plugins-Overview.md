@@ -7,6 +7,6 @@
 - 5 [Plugins](Plugins-Overview)
   - 5.1 [ssh Editor Plugin](ssh-Editor-Plugin)
   - 5.2 [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
-     - 5.2.1 [Start via Commandline](Toolchain-Update-Plugin-(s3.TUP)#start-via-commandline)
+     - 5.2.1 [Start via Commandline](Toolchain-Update-Plugin-(s3.TUP)#commandline)
 
 [Back to top](#top)
