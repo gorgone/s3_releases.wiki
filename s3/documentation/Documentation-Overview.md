@@ -1,7 +1,7 @@
 <a name="top" />
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview)
-<p align="right">[[/images/documentation.png]]</p>
+
 ## Contents
 
 - 1 [Overview](#overview)
