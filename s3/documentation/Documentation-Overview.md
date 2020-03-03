@@ -1,8 +1,8 @@
-<a name="top" />
+<a name="top" /><p align="right">[[/images/documentation.png]]</p>
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview)
 
-## Contents <p align="right">[[/images/documentation.png]]</p>
+## Contents
 
 - 1 [Overview](#overview)
 - 2 [Getting started](Setup-Overview)
