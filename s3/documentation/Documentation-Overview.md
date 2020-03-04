@@ -12,8 +12,8 @@
   - 5.1 [ssh Editor Plugin](ssh-Editor-Plugin)
   - 5.2 [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
 - 6 [Configuration Files](Configuration-Files-Overview)
-  - 6.1 [best.box.profile]
-  - 6.2 [upload.example.ssh]
+  - 6.1 [best.box.profile](Configuration-File-best.box.profile)
+  - 6.2 [upload.example.ssh](Configuration-File-upload.example.ssh)
   - 6.3 [toolchain.cfg](Configuration-File-toolchain.cfg)
   - 6.4 [simplebuild.config](Configuration-File-simplebuild.config)
   - 6.5 [compiler_option](Configuration-File-compiler_option)
