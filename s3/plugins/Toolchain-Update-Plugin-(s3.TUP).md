@@ -47,7 +47,7 @@ _**`./s3 tcupdate --reset`**_
 Recreates the configuration file plugin_update_toolchain.config.
 * _**`./s3 tcupdate -s`**_ or
 _**`./s3 tcupdate --setup`**_
-Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
+(Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
 
 ## Configuration file
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
@@ -75,7 +75,7 @@ Completely new toolchains can be created in this menu. The functionality is prov
 ![s3tup cross toolchain template menu](./s3/plugins/images/s3tup_template_menu.png)
 * **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling.
 * **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
-* **`<Setup>`** Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
+* **`<Setup>`** (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
 * **`<Edit>`** Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
