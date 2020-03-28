@@ -89,6 +89,7 @@ Completely new toolchains can be created in this menu. The functionality is prov
 | [ds418_aarch64](./../blob/master/support/crosstool/templates/ds418_aarch64) | **`Synology DiskStation DS418`** | aarch64 based, gcc 9.2.0, Glibc 2.25 |
 | [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) | **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc based, gcc 9.2.0, musl 1.1.24, OpenWrt 19.07 |
 | [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) | **`OpenEmbedded 2.0 STBs`** | mipsel based, gcc 9.2.0, Glibc 2.19 |
+| [qnap_armv7](./../blob/master/support/crosstool/templates/qnap_armv7) | **`QNAP ARM-Cortex-A9 devices`** | armv7 based, gcc 9.2.0, Glibc 2.17 |
 | [rpi_aarch64](./../blob/master/support/crosstool/templates/rpi_aarch64) | **`Raspberry Pi 3 Modell B+, 4 Model B`**	| aarch64 based, gcc 9.2.0, Glibc 2.30, **OS with 64-Bit-Kernel and -Userland-Libraries necessary** |
 | [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) | **`Raspberry Pi Zero W\|WH, 1 Model A/A+/B/B+`**	| armv6 based, gcc 9.2.0, Glibc 2.30 |
 | [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) | **`Raspberry Pi 2 Model B`** | armv7 based, gcc 9.2.0, Glibc 2.30 |
