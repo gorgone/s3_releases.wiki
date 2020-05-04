@@ -90,12 +90,12 @@ Completely new toolchains can be created in this menu. The functionality is prov
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) | **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) | **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) | **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 |
-| [ds216play_armv7](./../blob/master/support/crosstool/templates/ds216play_armv7) | **`Synology DiskStation DS216play`** | armv7-a+fp based, arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
+| [ds216play_armv7](./../blob/master/support/crosstool/templates/ds216play_armv7) | **`Synology DiskStation DS216play`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
 | [ds418_aarch64](./../blob/master/support/crosstool/templates/ds418_aarch64) | **`Synology DiskStation DS418`** | aarch64 based, aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
-| [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) | **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc based, powerpc 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
+| [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) | **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
 | [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) | **`OpenEmbedded 2.0 STBs`** | mips 32-bit LE, glibc 2.19, gcc 9.2.0, linux 5.5.5 |
 | [qnap_armv7](./../blob/master/support/crosstool/templates/qnap_armv7) | **`QNAP ARM-Cortex-A9 devices`** | arm cortex-a7 32-bit LE, glibc 2.17, gcc 9.2.0, linux 5.5.5 |
-| [rpi_aarch64](./../blob/master/support/crosstool/templates/rpi_aarch64) | **`Raspberry Pi 3 Modell B+, 4 Model B`**	| aarch64 based, aarch64 cortex-a53 64-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5, **OS with 64-Bit-Kernel and -Userland-Libraries necessary** |
+| [rpi_aarch64](./../blob/master/support/crosstool/templates/rpi_aarch64) | **`Raspberry Pi 3 Modell B+, 4 Model B`**	| aarch64 cortex-a53 64-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5, **OS with 64-Bit-Kernel and -Userland-Libraries necessary** |
 | [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) | **`Raspberry Pi Zero W\|WH, 1 Model A/A+/B/B+`**	| arm arm1176jzf-s 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
 | [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) | **`Raspberry Pi 2 Model B`** | arm cortex-a7 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
 | [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) | **`Raspberry Pi 2 Model B v1.2, 3 Modell A+\|B\|B+, 4 Model B`** | arm cortex-a53 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
