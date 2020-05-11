@@ -4,8 +4,9 @@
 
 *This page refers to version **0.12.0** of the Toolchain Update Plugin (s3.TUP).*
 
-*Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.11.0) for the corresponding documentation for version **0.11.0***<br>
-*Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.10.0) for the corresponding documentation for version **0.10.0***
+*Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.12.0) for the corresponding documentation for version **0.12.x***<br>
+*Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.11.0) for the corresponding documentation for version **0.11.x***<br>
+*Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.10.0) for the corresponding documentation for version **0.10.x***
 
 ## Purpose and functionality
 * Install or update libraries such as OpenSSL, libusb, PCSC-Lite, zlib etc. in cross toolchains from simplebuild3 (extendable via flexible configuration file)
