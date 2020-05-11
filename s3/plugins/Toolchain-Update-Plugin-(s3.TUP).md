@@ -44,6 +44,9 @@ Change the value of variables in the configuration file plugin_update_toolchain.
 * _**`./s3 tcupdate -ctng TEMPLATE-NAME`**_ or
 _**`./s3 tcupdate --crosstool-ng TEMPLATE-NAME`**_
 Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
+* _**`./s3 tcupdate -fng TEMPLATE-NAME`**_ or
+_**`./s3 tcupdate --freetz-ng TEMPLATE-NAME`**_
+Opens the menu of [Freetz-NG] (https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (Freetz-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
 * _**`./s3 tcupdate -d TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_ or
 _**`./s3 tcupdate --duplicate TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_
 Create a copy of the specified toolchain. A tar.xz archive is created in the s3 downloads folder and restored under the new toolchain name.
@@ -52,7 +55,7 @@ _**`./s3 tcupdate --reset`**_
 Recreates the configuration file plugin_update_toolchain.config.
 * _**`./s3 tcupdate -s`**_ or
 _**`./s3 tcupdate --setup`**_
-(Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
+(Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng and [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng.
 
 ## Configuration file
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
