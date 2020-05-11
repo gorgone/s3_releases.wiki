@@ -83,7 +83,7 @@ Completely new toolchains can be created in this menu. The functionality is prov
 ![s3tup cross toolchain template menu](./s3/plugins/images/s3tup_template_menu.png)
 * **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling.
 * **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
-* **`<Setup>`** (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/source.
+* **`<Setup>`** (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng and [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng.
 * **`<Edit>`** Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
