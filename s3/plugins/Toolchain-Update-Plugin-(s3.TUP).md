@@ -96,7 +96,7 @@ Completely new toolchains can be created in this menu. The functionality is prov
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 |
 | [ds216play_armv7](./../blob/master/support/crosstool/templates/ds216play_armv7) |CTNG| **`Synology DiskStation DS216play`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
 | [ds418_aarch64](./../blob/master/support/crosstool/templates/ds418_aarch64) |CTNG| **`Synology DiskStation DS418`** | aarch64 based, aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
-| [fritzOS-musl-LAB_mips](./../blob/master/support/crosstool/templates/fritzOS-musl-LAB_mips)|FNG|**`FRITZ!OS musl Labor (7590)`**| mips mips1 32-bit BE, musl 1.1.23, gcc 9.2.0, linux 5.5.5 |
+| [fritzOS-musl-LAB_mips](./../blob/master/support/crosstool/templates/fritzOS-musl-LAB_mips)|CTNG|**`FRITZ!OS musl Labor (7590)`**| mips mips1 32-bit BE, musl 1.1.23, gcc 9.2.0, linux 5.5.5 |
 | [fritzOS-uClibc-69x_mips](./../blob/master/support/crosstool/templates/fritzOS-uClibc-69x_mips)|FNG|**`FRITZ!OS uClibc Release 6.9x (older Models)`**| mips 32-bit BE, uClibc 0.9.33.2, gcc 5.5.0, linux 3.10.12 |
 | [fritzOS-uClibc-71x_mips](./../blob/master/support/crosstool/templates/fritzOS-uClibc-71x_mips)|FNG|**`FRITZ!OS uClibc Release 7.1x (current Models)`**| mips 32-bit BE, uClibc 1.0.14, gcc 5.5.0, linux 3.10.104 |
 | [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) |CTNG| **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
