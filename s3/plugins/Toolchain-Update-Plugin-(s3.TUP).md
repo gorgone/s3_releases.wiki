@@ -14,8 +14,8 @@
 * Creation of new cross toolchains based on [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/)
 
 ## Prerequisites
-The following packages are installed automatically when the plugin is started:
-_**`autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libncurses5-dev libstdc++6 libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils file cmp`**_
+The following (ubuntu) packages are installed automatically when the plugin is started:
+_**`autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils file diffutils imagemagick inkscape pkg-config python gettext ruby libncurses-dev libacl1-dev libcap-dev libreadline-dev libglib2.0-dev libstdc++6`**_
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
