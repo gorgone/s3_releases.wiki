@@ -87,25 +87,25 @@ Completely new toolchains can be created in this menu. The functionality is prov
 * **`<Edit>`** Opens the menu of [crosstool-NG](https://crosstool-ng.github.io/) or [Freetz-NG](https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
-| Template                   | Type                       | Description                     | Components                    |
-|----------------------------|----------------------------|---------------------------------|-------------------------------|
-| [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) |crosstool-NG| **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.19, gcc 9.2.0, linux 5.5.5, **OpenWrt 18.06** |
-| [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) |crosstool-NG| **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
-| [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |crosstool-NG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
-| [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |crosstool-NG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
-| [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |crosstool-NG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 |
-| [ds216play_armv7](./../blob/master/support/crosstool/templates/ds216play_armv7) |crosstool-NG| **`Synology DiskStation DS216play`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
-| [ds418_aarch64](./../blob/master/support/crosstool/templates/ds418_aarch64) |crosstool-NG| **`Synology DiskStation DS418`** | aarch64 based, aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
-| [fritzOS-musl-LAB_mips]|Freetz-NG|||
-| [fritzOS-uClibc-69x_mips]|Freetz-NG|||
-| [fritzOS-uClibc-71x_mips]|Freetz-NG|||
-| [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) |crosstool-NG| **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
-| [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) |crosstool-NG| **`OpenEmbedded 2.0 STBs`** | mips 32-bit LE, glibc 2.19, gcc 9.2.0, linux 5.5.5 |
-| [qnap_armv7](./../blob/master/support/crosstool/templates/qnap_armv7) |crosstool-NG| **`QNAP ARM-Cortex-A9 devices`** | arm cortex-a7 32-bit LE, glibc 2.17, gcc 9.2.0, linux 5.5.5 |
-| [rpi_aarch64](./../blob/master/support/crosstool/templates/rpi_aarch64) |crosstool-NG| **`Raspberry Pi 3 Modell B+, 4 Model B`**	| aarch64 cortex-a53 64-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5, **OS with 64-Bit-Kernel and -Userland-Libraries necessary** |
-| [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) |crosstool-NG| **`Raspberry Pi Zero W\|WH, 1 Model A/A+/B/B+`**	| arm arm1176jzf-s 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
-| [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) |crosstool-NG| **`Raspberry Pi 2 Model B`** | arm cortex-a7 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
-| [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) |crosstool-NG| **`Raspberry Pi 2 Model B v1.2, 3 Modell A+\|B\|B+, 4 Model B`** | arm cortex-a53 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
-| [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) |crosstool-NG| **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
+| Template                   | Type                  | Description                     | Components                    |
+|----------------------------|-----------------------|---------------------------------|-------------------------------|
+| [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) |CTNG| **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.19, gcc 9.2.0, linux 5.5.5, **OpenWrt 18.06** |
+| [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) |CTNG| **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
+| [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
+| [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
+| [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 |
+| [ds216play_armv7](./../blob/master/support/crosstool/templates/ds216play_armv7) |CTNG| **`Synology DiskStation DS216play`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
+| [ds418_aarch64](./../blob/master/support/crosstool/templates/ds418_aarch64) |CTNG| **`Synology DiskStation DS418`** | aarch64 based, aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
+| [fritzOS-musl-LAB_mips]|FNG|||
+| [fritzOS-uClibc-69x_mips]|FNG|||
+| [fritzOS-uClibc-71x_mips]|FNG|||
+| [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) |CTNG| **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
+| [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) |CTNG| **`OpenEmbedded 2.0 STBs`** | mips 32-bit LE, glibc 2.19, gcc 9.2.0, linux 5.5.5 |
+| [qnap_armv7](./../blob/master/support/crosstool/templates/qnap_armv7) |CTNG| **`QNAP ARM-Cortex-A9 devices`** | arm cortex-a7 32-bit LE, glibc 2.17, gcc 9.2.0, linux 5.5.5 |
+| [rpi_aarch64](./../blob/master/support/crosstool/templates/rpi_aarch64) |CTNG| **`Raspberry Pi 3 Modell B+, 4 Model B`**	| aarch64 cortex-a53 64-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5, **OS with 64-Bit-Kernel and -Userland-Libraries necessary** |
+| [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) |CTNG| **`Raspberry Pi Zero W\|WH, 1 Model A/A+/B/B+`**	| arm arm1176jzf-s 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
+| [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) |CTNG| **`Raspberry Pi 2 Model B`** | arm cortex-a7 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
+| [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) |CTNG| **`Raspberry Pi 2 Model B v1.2, 3 Modell A+\|B\|B+, 4 Model B`** | arm cortex-a53 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
+| [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) |CTNG| **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
 
 [Back to top](#top)
