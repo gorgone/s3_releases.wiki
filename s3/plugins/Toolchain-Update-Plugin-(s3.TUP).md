@@ -108,4 +108,6 @@ Completely new toolchains can be created in this menu. The functionality is prov
 | [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) |CTNG| **`Raspberry Pi 2 Model B v1.2, 3 Modell A+\|B\|B+, 4 Model B`** | arm cortex-a53 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
 | [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) |CTNG| **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 |
 
+CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https://freetz-ng.github.io/)
+
 [Back to top](#top)
