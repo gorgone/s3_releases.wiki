@@ -87,8 +87,8 @@ Completely new toolchains can be created in this menu. The functionality is prov
 * **`<Edit>`** Opens the menu of [crosstool-NG](https://crosstool-ng.github.io/) or [Freetz-NG](https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
-| Template                   | Type                  | Description                     | Components                    | From Version |
-|----------------------------|-----------------------|---------------------------------|-------------------------------|--------------|
+| Template                   | Type                  | Description                     | Components                    | Version |
+|----------------------------|-----------------------|---------------------------------|-------------------------------|---------|
 | [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) |CTNG| **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.19, gcc 9.2.0, linux 5.5.5, **OpenWrt 18.06** |
 | [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) |CTNG| **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
@@ -101,8 +101,8 @@ Completely new toolchains can be created in this menu. The functionality is prov
 | [fritzOS-uClibc-71x_mips](./../blob/master/support/crosstool/templates/fritzOS-uClibc-71x_mips)|FNG|**`FRITZ!OS uClibc Release 7.1x (current Models)`**| mips 32-bit BE, uClibc 1.0.14, gcc 5.5.0, linux 3.10.104 |
 | [mpc85xx_powerpc](./../blob/master/support/crosstool/templates/mpc85xx_powerpc) |CTNG| **`mpc85xx,Freescale MPC85xx Big Endian e.g. tp-link TL-WDR4900`** | powerpc 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
 | [oe20_mipsel](./../blob/master/support/crosstool/templates/oe20_mipsel) |CTNG| **`OpenEmbedded 2.0 STB's`** | mips 32-bit LE, glibc 2.19, gcc 9.2.0, linux 5.5.5 |
-| [oe20_sh4](./../blob/master/support/crosstool/templates/oe20_sh4) |CTNG| **`OpenEmbedded 2.0 STB's`** | sh4 32-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5, **backward compatibility down to glibc 2.14** |
-| [oe20_sh_multilib](./../blob/master/support/crosstool/templates/oe20_sh_multilib) |CTNG| **`OpenEmbedded 2.0 STB's multilib support for other/older Super-H variants`** | sh 32-bit LE+BE, glibc 2.25, gcc 9.2.0, linux 5.5.5, **backward compatibility down to glibc 2.10** |
+| [oe20_sh4](./../blob/master/support/crosstool/templates/oe20_sh4) |CTNG| **`OpenEmbedded 2.0 STB's`** | sh4 32-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5, **backward compatibility down to glibc 2.14** | 0.13.3 |
+| [oe20_sh_multilib](./../blob/master/support/crosstool/templates/oe20_sh_multilib) |CTNG| **`OpenEmbedded 2.0 STB's multilib support for other/older Super-H variants`** | sh 32-bit LE+BE, glibc 2.25, gcc 9.2.0, linux 5.5.5, **backward compatibility down to glibc 2.10** | 0.13.3 |
 | [qnap_armv7](./../blob/master/support/crosstool/templates/qnap_armv7) |CTNG| **`QNAP ARM-Cortex-A9 devices`** | arm cortex-a7 32-bit LE, glibc 2.17, gcc 9.2.0, linux 5.5.5 |
 | [rpi_aarch64](./../blob/master/support/crosstool/templates/rpi_aarch64) |CTNG| **`Raspberry Pi 3 Modell B+, 4 Model B`**	| aarch64 cortex-a53 64-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5, **OS with 64-Bit-Kernel and -Userland-Libraries necessary** |
 | [rpi_armv6](./../blob/master/support/crosstool/templates/rpi_armv6) |CTNG| **`Raspberry Pi Zero W\|WH, 1 Model A/A+/B/B+`**	| arm arm1176jzf-s 32-bit LE, glibc 2.30, gcc 9.2.0, linux 5.5.5 |
