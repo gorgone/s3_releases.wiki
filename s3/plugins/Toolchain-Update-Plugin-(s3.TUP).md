@@ -87,8 +87,8 @@ Completely new toolchains can be created in this menu. The functionality is prov
 * **`<Edit>`** Opens the menu of [crosstool-NG](https://crosstool-ng.github.io/) or [Freetz-NG](https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
-| Template                   | Type                  | Description                     | Components                    |
-|----------------------------|-----------------------|---------------------------------|-------------------------------|
+| Template                   | Type                  | Description                     | Components                    | From Version |
+|----------------------------|-----------------------|---------------------------------|-------------------------------|--------------|
 | [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) |CTNG| **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.19, gcc 9.2.0, linux 5.5.5, **OpenWrt 18.06** |
 | [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) |CTNG| **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** |
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 |
