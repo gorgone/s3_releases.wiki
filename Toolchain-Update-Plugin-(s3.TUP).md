@@ -90,7 +90,7 @@ Completely new toolchains can be created in this menu. The functionality is prov
 ## Available Cross Toolchain Templates
 | Template                   | Type                  | Description                     | Components                    | Version | Version added | Version updated |
 |----------------------------|-----------------------|---------------------------------|-------------------------------|---------|---------------|---------------|
-| [ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) |CTNG| **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.19, gcc 9.2.0, linux 5.5.5, **OpenWrt 18.06** | 0.8.5 | 0.12.5 |
+| [owrt_ar71xx_mips](./../blob/master/support/crosstool/templates/ar71xx_mips) |CTNG| **`ar71xx, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.19, gcc 9.2.0, linux 5.5.5, **OpenWrt 18.06** | 3 | 0.8.5 | 0.12.5 |
 | [ath79_mips](./../blob/master/support/crosstool/templates/ath79_mips) |CTNG| **`ath79, mips_24kc Big Endian e.g. tp-link Archer C7`** | mips 32-bit BE, musl 1.1.24, gcc 9.2.0, linux 5.5.5, **OpenWrt 19.07** | 0.8.4a | 0.12.5 |
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 | 0.7.0 | 0.12.5 |
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 | 0.7.0 | 0.12.5 |
