@@ -88,8 +88,8 @@ Completely new toolchains can be created in this menu. The functionality is prov
 * **`<Edit>`** Opens the menu of [crosstool-NG](https://crosstool-ng.github.io/) or [Freetz-NG](https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
-| Template                   | Type                  | Description                     | Components                    | Template Version | Plugin Version added | Plugin Version updated |
-|----------------------------|-----------------------|---------------------------------|-------------------------------|---------|---------------|---------------|
+| Template | Type | Description | Components | Template Version | Plugin Version added | Plugin Version updated |
+|---|---|---|---|:-:|:-:|:-:|
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips mips1 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
