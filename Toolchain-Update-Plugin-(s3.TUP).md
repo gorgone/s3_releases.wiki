@@ -24,7 +24,9 @@ Since version 0.16.0 the plugin use the s3 integrated localization support. The 
 
 | Language | Keys | Status |
 |---|:-:|:-:|
-| English (en) | 126 | 100% |
+| Bulgarian (bg) | 0/117 | 0% |
+| German (de) | 117/117 | 100% |
+| English (en) | 117/117 | 100% |
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
