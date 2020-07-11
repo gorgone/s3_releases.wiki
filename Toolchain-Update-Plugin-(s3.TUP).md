@@ -2,7 +2,7 @@
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Plugins**](Plugins-Overview) » [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
 
-*This page refers to version **0.15.0** of the Toolchain Update Plugin (s3.TUP).*
+*This page refers to version **0.16.x** of the Toolchain Update Plugin (s3.TUP).*
 
 *Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.15.0) for the corresponding documentation for version **0.15.x***<br>
 *Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.14.0) for the corresponding documentation for version **0.14.x***<br>
