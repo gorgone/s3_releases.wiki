@@ -19,6 +19,12 @@
 The following (ubuntu) packages are installed automatically when the plugin is started:
 _**`autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq libtool libtool-bin make patch python3-dev rsync texinfo unzip wget xz-utils file diffutils imagemagick inkscape pkg-config python gettext ruby libncurses-dev libacl1-dev libcap-dev libreadline-dev libglib2.0-dev libstdc++6`**_
 
+## Localization
+Since version 0.16.0 the plugin use the s3 integrated localization support. The translation status is shown below:
+| Language | Keys | Status |
+|::-|:-:|:-:|
+| English (en) | 126 | 100% |
+
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
 ### Main menu
