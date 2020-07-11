@@ -21,8 +21,9 @@ _**`autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq l
 
 ## Localization
 Since version 0.16.0 the plugin use the s3 integrated localization support. The translation status is shown below:
+
 | Language | Keys | Status |
-|::-|:-:|:-:|
+|---|:-:|:-:|
 | English (en) | 126 | 100% |
 
 ## Start via simplebuild3 menu
