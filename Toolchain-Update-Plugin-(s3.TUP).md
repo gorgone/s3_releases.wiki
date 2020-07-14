@@ -24,7 +24,7 @@ Since version 0.16.0 the plugin use the s3 integrated localization support. The 
 Translators are very welcome):
 | Language | Keys | Status |
 |---|:-:|:-:|
-| Bulgarian (bg) | 0/117 | 0% `#ffffff`|
+| Bulgarian (bg) | 0/117 | 0% |`#ffffff`
 | German (de) | 117/117 | 100% |
 | English (en) | 117/117 | 100% |
 | Spanish (es) | 0/117 | 0% |
