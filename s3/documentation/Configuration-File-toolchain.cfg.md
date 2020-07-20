@@ -18,7 +18,7 @@
 | **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";` | Extra build configuration variables for oscam used/needed by this cross toolchain. |
 | **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";` | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
 | **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
-| **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
+| **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="/app/data/oscam";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **stapi_allowed**<br/>`stapi_allowed="1";` | Indicates (0\|1) whether a STAPI library can be integrated. |
 | **stapi_lib_custom**<br/>`stapi_lib_custom="";` | Specify a custom STAPI library to included in the build process. This library has to be located in support/stapi folder. |
 | **_toolchainfilename**<br/>`_toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6";` | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. |
