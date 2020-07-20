@@ -16,11 +16,11 @@
 | **_self_build**<br/>`_self_build="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain was created on the build computer or not. This variable is automatically set up in the toolchain configuration file, e.g. by the s3TUP plugin after creating a new cross toolchain. |
 | **default_use**<br/>`default_use="USE_UTF8 USE_LIBCRYPTO";` | Standard build configuration variables for oscam used by this cross toolchain. |
 | **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
-| **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
+| **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";` | Extra build configuration variables for oscam used/needed by this cross toolchain. |
 | **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";` | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
-| **stapi_allowed**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
-| **stapi_lib_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
+| **stapi_allowed**<br/>`stapi_allowed="1";` | Indicates (0\|1) whether a STAPI library can be integrated. |
+| **stapi_lib_custom**<br/>`stapi_lib_custom="";` | Specify a custom STAPI library to included in the build process. This library has to be located in support/stapi folder. |
 | **_toolchainfilename**<br/>`_toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6";` | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. |
 | **_md5sum**<br/>`_md5sum="09cfbf19e4f4e7c1a2c033dd12a09b4a  Toolchain-MIPS-Tuxbox-OE1.6_s_u_p.tar.xz";` | MD5 sum and name of the cross toolchain archive downloaded and saved in the in the s3's downloads folder. |
 | **_tc_info**<br/>`_tc_info="\n<br/>      !!! Dreambox & VU+ (OE 1.6) !!!\n<br/>     this toolchain is compatible with\n<br/>\n<br/>Dreambox: dm500,dm800,500HD,800HD,800SE,7020HD,<br/>          7025,8000\n<br/>VU+     : Zero,Solo²,SoloSE,SoloSE(V2),Duo,Duo²";` | Extended information about the cross toolchain. This info is displayed in simplebuild menus. |
