@@ -15,10 +15,10 @@
 | **_androidndkdir**<br/>`_androidndkdir="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain needs the additional environment variable ANDROID_NDK is set when building or not. If _androidndkdir="1", s3 automatically sets the ANDROID_NDK variable to the toolchain directory during the build process. |
 | **_self_build**<br/>`_self_build="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain was created on the build computer or not. This variable is automatically set up in the toolchain configuration file, e.g. by the s3TUP plugin after creating a new cross toolchain. |
 | **default_use**<br/>`default_use="USE_UTF8 USE_LIBCRYPTO";` | Standard build configuration variables for oscam used by this cross toolchain. |
-| **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
-| **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";` | Extra build configuration variables for oscam used/needed by this cross toolchain. |
 | **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";` | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
+| **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
+| **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **stapi_allowed**<br/>`stapi_allowed="1";` | Indicates (0\|1) whether a STAPI library can be integrated. |
 | **stapi_lib_custom**<br/>`stapi_lib_custom="";` | Specify a custom STAPI library to included in the build process. This library has to be located in support/stapi folder. |
 | **_toolchainfilename**<br/>`_toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6";` | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. |
