@@ -11,11 +11,18 @@
 | **_compiler**<br/>`_compiler="mipsel-unknown-linux-gnu-";` | File name of the cross toolchains gcc compiler binary file without the ending gcc. |
 | **_sysroot**<br/>`_sysroot="mipsel-unknown-linux-gnu/sys-root/usr";` | Relative path of the cross toolchain sysroot folder. |
 | **_libsearchdir**<br/>`_libsearchdir="/lib";`<br/>_(currently not used)_ | Additional library search directory for the gcc compiler to search for required libraries during the build process |
-| **_stagingdir**<br/>`_stagingdir="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain needs the additional environment variable STAGING_DIR is set when building or not. If _stagingdir="1", s3 sets the STAGING_DIR automatically during build process. |
+| **_stagingdir**<br/>`_stagingdir="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain needs the additional environment variable STAGING_DIR is set when building or not. If _stagingdir="1", s3 automatically sets the STAGING_DIR variable to the toolchain directory during the build process. |
+| **_androidndkdir**<br/>`_androidndkdir="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain needs the additional environment variable ANDROID_NDK is set when building or not. If _androidndkdir="1", s3 automatically sets the ANDROID_NDK variable to the toolchain directory during the build process. |
 | **_self_build**<br/>`_self_build="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain was created on the build computer or not. This variable is automatically set up in the toolchain configuration file, e.g. by the s3TUP plugin after creating a new cross toolchain. |
 | **default_use**<br/>`default_use="USE_UTF8 USE_LIBCRYPTO";` | Standard build configuration variables for oscam used by this cross toolchain. |
 | **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
 | **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
+
+| **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";` | Extra build configuration variables for oscam used/needed by this cross toolchain. |
+| **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";` | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
+| **stapi_allowed**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
+| **stapi_lib_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
+
 | **_toolchainfilename**<br/>`_toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6";` | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. |
 | **_md5sum**<br/>`_md5sum="09cfbf19e4f4e7c1a2c033dd12a09b4a  Toolchain-MIPS-Tuxbox-OE1.6_s_u_p.tar.xz";` | MD5 sum and name of the cross toolchain archive downloaded and saved in the in the s3's downloads folder. |
 | **_tc_info**<br/>`_tc_info="\n<br/>      !!! Dreambox & VU+ (OE 1.6) !!!\n<br/>     this toolchain is compatible with\n<br/>\n<br/>Dreambox: dm500,dm800,500HD,800HD,800SE,7020HD,<br/>          7025,8000\n<br/>VU+     : Zero,Solo²,SoloSE,SoloSE(V2),Duo,Duo²";` | Extended information about the cross toolchain. This info is displayed in simplebuild menus. |
