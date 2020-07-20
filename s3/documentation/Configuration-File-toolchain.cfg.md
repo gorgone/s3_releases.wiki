@@ -17,12 +17,10 @@
 | **default_use**<br/>`default_use="USE_UTF8 USE_LIBCRYPTO";` | Standard build configuration variables for oscam used by this cross toolchain. |
 | **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
 | **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
-
 | **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";` | Extra build configuration variables for oscam used/needed by this cross toolchain. |
 | **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";` | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
 | **stapi_allowed**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
 | **stapi_lib_custom**<br/>`_oscamconfdir_custom="";` | Custom configuration directory where oscam expects its configuration files. |
-
 | **_toolchainfilename**<br/>`_toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6";` | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. |
 | **_md5sum**<br/>`_md5sum="09cfbf19e4f4e7c1a2c033dd12a09b4a  Toolchain-MIPS-Tuxbox-OE1.6_s_u_p.tar.xz";` | MD5 sum and name of the cross toolchain archive downloaded and saved in the in the s3's downloads folder. |
 | **_tc_info**<br/>`_tc_info="\n<br/>      !!! Dreambox & VU+ (OE 1.6) !!!\n<br/>     this toolchain is compatible with\n<br/>\n<br/>Dreambox: dm500,dm800,500HD,800HD,800SE,7020HD,<br/>          7025,8000\n<br/>VU+     : Zero,Solo²,SoloSE,SoloSE(V2),Duo,Duo²";` | Extended information about the cross toolchain. This info is displayed in simplebuild menus. |
