@@ -2,7 +2,7 @@
 
 [**HOME**](Home) » [**Documentation**](Documentation-Overview) » [**Plugins**](Plugins-Overview) » [Toolchain Update Plugin (s3.TUP)](Toolchain-Update-Plugin-(s3.TUP))
 
-*This page refers to version **0.16.x** of the Toolchain Update Plugin (s3.TUP).*
+*This page refers to version **0.20.x** of the Toolchain Update Plugin (s3.TUP).*
 
 *Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.16.0) for the corresponding documentation for version **0.16.x***<br>
 *Click [here](Toolchain-Update-Plugin-(s3.TUP)-v0.15.0) for the corresponding documentation for version **0.15.x***<br>
@@ -14,7 +14,7 @@
 ## Purpose and functionality
 * Install or update libraries such as OpenSSL, libusb, PCSC-Lite, zlib etc. in cross toolchains from simplebuild3 (extendable via flexible configuration file)
 * Copy, duplicate and backup of cross toolchains
-* Creation of new cross toolchains based on [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/)
+* Creation of new cross toolchains based on [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/), [Android NDK](https://developer.android.com/ndk/)
 
 ## Prerequisites
 The following (ubuntu) packages are installed automatically when the plugin is started:
@@ -66,6 +66,9 @@ Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual ed
 * _**`./s3 tcupdate -fng TEMPLATE-NAME`**_ or
 _**`./s3 tcupdate --freetz-ng TEMPLATE-NAME`**_
 Opens the menu of [Freetz-NG] (https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (Freetz-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
+* _**`./s3 tcupdate -andk TEMPLATE-NAME`**_ or
+_**`./s3 tcupdate --android-ndk TEMPLATE-NAME`**_
+Opens the system editor for manual editing of the [Android NDK](https://developer.android.com/ndk/) toolchain configuration options. Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
 * _**`./s3 tcupdate -d TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_ or
 _**`./s3 tcupdate --duplicate TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_
 Create a copy of the specified toolchain. A tar.xz archive is created in the s3 downloads folder and restored under the new toolchain name.
@@ -74,7 +77,7 @@ _**`./s3 tcupdate --reset`**_
 Recreates the configuration file plugin_update_toolchain.config.
 * _**`./s3 tcupdate -s`**_ or
 _**`./s3 tcupdate --setup`**_
-(Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng and [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng.
+(Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng, [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng and [Android NDK](https://developer.android.com/ndk/) in the folder support/crosstool/android-ndk.
 
 ## Configuration file
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
@@ -97,18 +100,19 @@ The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are lis
 * **`<Info>`** Displays detailed information about the toolchain and configuration of the selected library.
 
 ## Cross Toolchain Template Menu
-Completely new toolchains can be created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/) and [Freetz-NG](https://freetz-ng.github.io/) toolchain generators depending on the listed templates. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/) or [Freetz-NG](https://freetz-ng.github.io/) in order to create new or rebuild existing toolchains for s3. 
+Completely new toolchains can be created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) and [Android NDK](https://developer.android.com/ndk/) toolchain generators depending on the listed templates. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) or [Android NDK](https://developer.android.com/ndk/) in order to create new or rebuild existing toolchains for s3. 
 Toolchains based on these templates have already been tested and work for different systems. **Please make sure that s3 is not executed as root or via sudo. This is not necessary and involves some security risks!** If there are reasons to run as root, you can force it with the following command: _**`./s3 tcupdate --config "CTNG_BUILD_AS_ROOT" "1"`**_
 
 ![s3tup cross toolchain template menu](./s3/plugins/images/s3tup_template_menu_2.png)
 * **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling. Once integrated, libraries are automatically reintegrated when an existing toolchain is recreated. This automatism can be deactivated with the command: _**`./s3 tcupdate --config "LIBS_AUTO_INTEGRATE" "0"`**_
 * **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
-* **`<Setup>`** (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng and [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng.
-* **`<Edit>`** Opens the menu of [crosstool-NG](https://crosstool-ng.github.io/) or [Freetz-NG](https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
+* **`<Setup>`** (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng,  [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng and [Android NDK](https://developer.android.com/ndk/) in the folder support/crosstool/android-ndk.
+* **`<Edit>`** Opens the menu/editor of [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) or [Android NDK](https://developer.android.com/ndk/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
 ## Available Cross Toolchain Templates
 | Template | Type | Description | Components | Template Version | Plugin Version added | Plugin Version updated |
 |---|---|---|---|:-:|:-:|:-:|
+| [android_nougat_arm](./../blob/master/support/crosstool/templates/android_nougat_arm) |ANDK| **`Android 7.0 Nougat STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 24, clang 9.0.8, Linux 4.9.0 | 1 | 0.20.0 ||
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips mips1 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
@@ -135,6 +139,6 @@ Toolchains based on these templates have already been tested and work for differ
 | [synology_armv7](./../blob/master/support/crosstool/templates/synology_armv7) |CTNG| **`Synology DS216play`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) |CTNG| **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 
-CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https://freetz-ng.github.io/)
+CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https://freetz-ng.github.io/), ANDK - [Android NDK](https://developer.android.com/ndk/)
 
 [Back to top](#top)
