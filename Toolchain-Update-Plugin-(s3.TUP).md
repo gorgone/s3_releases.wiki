@@ -62,10 +62,10 @@ _**`./s3 tcupdate --config VARIABLE-NAME VALUE`**_
 Change the value of variables in the configuration file plugin_update_toolchain.config directly. Only variables existing in the configuration file can be changed.
 * _**`./s3 tcupdate -ctng TEMPLATE-NAME`**_ or
 _**`./s3 tcupdate --crosstool-ng TEMPLATE-NAME`**_
-Opens the menu of [crosstool-NG] (https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
+Opens the menu of [crosstool-NG](https://crosstool-ng.github.io/) for manual editing of the toolchain configuration options (crosstool-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
 * _**`./s3 tcupdate -fng TEMPLATE-NAME`**_ or
 _**`./s3 tcupdate --freetz-ng TEMPLATE-NAME`**_
-Opens the menu of [Freetz-NG] (https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (Freetz-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
+Opens the menu of [Freetz-NG](https://freetz-ng.github.io/) for manual editing of the toolchain configuration options (Freetz-NG Menu). Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
 * _**`./s3 tcupdate -andk TEMPLATE-NAME`**_ or
 _**`./s3 tcupdate --android-ndk TEMPLATE-NAME`**_
 Opens the system editor for manual editing of the [Android NDK](https://developer.android.com/ndk/) toolchain configuration options. Depending on the specified toolchain template, an existing template is edited or a new one is created. After closing the menu, you can save the template and / or create a new toolchain based on this template.
@@ -83,7 +83,7 @@ _**`./s3 tcupdate --setup`**_
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
 
 ## Toolchain Menu
-The toolchains already installed in s3 are listed here. The toolchains created with [crosstool-NG](https://crosstool-ng.github.io/)/[Freetz-NG](https://freetz-ng.github.io/) show the creation time at the end of the description in green letters.
+The toolchains already installed in s3 are listed here. The toolchains created with thos plugin shows the creation time at the end of the description in green letters.
 
 ![s3tup toolchain menu](./s3/plugins/images/s3tup_toolchain_menu.png)
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
