@@ -117,6 +117,7 @@ Toolchains based on these templates have already been tested and work for differ
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips mips1 32-bit LE, glibc 2.24, gcc 9.2.0, linux 5.5.5 | 4 | 0.7.0 | 0.14.3 |
 | [fos_g71x_mips](./../blob/master/support/crosstool/templates/fos_g71x_mips)|CTNG|**`FRITZ!Box 7582\|7581 7.1x`**| mips mips1 32-bit BE, glibc 2.24, gcc 9.2.0, linux 5.5.5 | 1 | 0.14.0 ||
+| [fos_m72x_mips](./../blob/master/support/crosstool/templates/fos_m72x_mips)|CTNG|**`FRITZ!Box 7590 and other GRX models Release 7.2x`**| mips mips1 32-bit BE, musl 1.1.23, gcc 9.2.0, linux 5.5.5 | 1 | 0.20.2 | |
 | [fos_mLAB_mips](./../blob/master/support/crosstool/templates/fos_mLAB_mips)|CTNG|**`FRITZ!Box 7590 Labor`**| mips mips1 32-bit BE, musl 1.1.23, gcc 9.2.0, linux 5.5.5 | 2 | 0.13.0 | 0.14.0 |
 | [fos_u69x_mips](./../blob/master/support/crosstool/templates/fos_u69x_mips)|FNG|**`FRITZ!Box 7590\|7490 6.9x`**| mips mips32r2 32-bit BE, uClibc 0.9.33.2, gcc 5.5.0, linux 3.10.12 | 2 | 0.13.0 | 0.14.0 |
 | [fos_u71x_arm](./../blob/master/support/crosstool/templates/fos_u71x_arm)|FNG|**`FRITZ!Box 7530\|7520 7.1x`**| arm armv7-a 32-bit LE, uClibc 1.0.14, gcc 5.5.0, linux 4.4.60 | 1 | 0.14.0 ||
