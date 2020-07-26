@@ -142,8 +142,9 @@ Toolchains based on these templates have already been tested and work for differ
 
 CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https://freetz-ng.github.io/), ANDK - [Android NDK](https://developer.android.com/ndk/)
 
-## Cross Toolchain Templates Internal Settings
+## Internal settings of Cross Toolchain Templates
 | Setting | Description | Mandatory |
 |---|---|:-:|
+| #toolchain template | template description used in menus | Yes |
 
 [Back to top](#top)
