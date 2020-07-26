@@ -145,6 +145,6 @@ CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https:
 ## Internal settings of Cross Toolchain Templates
 | Setting | Description | Mandatory |
 |---|---|:-:|
-| #toolchain template | template description used in menus | Yes |
+| #toolchain template <br> **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | template description used in menus | Yes |
 
 [Back to top](#top)
