@@ -25,7 +25,7 @@ Since version 0.16.0 the plugin use the s3 integrated localization support. The 
 Translators are very welcome):
 | Language | Keys | Status |
 |---|:-:|:-:|
-| [Bulgarian](./../blob/master/support/translation/bg) (bg) | 0/117 | 0% |
+| [Bulgarian (bg)](./../blob/master/support/translation/bg) | 0/117 | 0% |
 | [German (de)](./../blob/master/support/translation/de) | 117/117 | 100% |
 | [English (en)](./../blob/master/support/translation/en) | 117/117 | 100% |
 | [Spanish (es)](./../blob/master/support/translation/es) | 0/117 | 0% |
