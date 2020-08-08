@@ -26,15 +26,15 @@ Translators are very welcome):
 | Language | Keys | Status |
 |---|:-:|:-:|
 | [Bulgarian](./../blob/master/support/translation/bg) (bg) | 0/117 | 0% |
-| German (de) | 117/117 | 100% |
-| English (en) | 117/117 | 100% |
-| Spanish (es) | 0/117 | 0% |
-| French (fr) | 0/117 | 0% |
-| Italian(it) | 0/117 | 0% |
-| Dutch (nl) | 0/117 | 0% |
-| Polish (pl) | 0/117 | 0% |
-| Portuguese (pt) | 0/117 | 0% |
-| Turkish (tr) | 117/117 | 99% |
+| [German (de)](./../blob/master/support/translation/de) | 117/117 | 100% |
+| [English (en)](./../blob/master/support/translation/en) | 117/117 | 100% |
+| [Spanish (es)](./../blob/master/support/translation/es) | 0/117 | 0% |
+| [French (fr)](./../blob/master/support/translation/fr) | 0/117 | 0% |
+| [Italian(it)](./../blob/master/support/translation/it) | 0/117 | 0% |
+| [Dutch (nl)](./../blob/master/support/translation/nl) | 0/117 | 0% |
+| [Polish (pl)](./../blob/master/support/translation/pl) | 0/117 | 0% |
+| [Portuguese (pt)](./../blob/master/support/translation/pt) | 0/117 | 0% |
+| [Turkish (tr)](./../blob/master/support/translation/tr) | 117/117 | 99% |
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
