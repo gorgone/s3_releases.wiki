@@ -30,7 +30,7 @@ Translators are very welcome):
 | [English (en)](./../blob/master/support/translation/en) | 117/117 | 100% |
 | [Spanish (es)](./../blob/master/support/translation/es) | 0/117 | 0% |
 | [French (fr)](./../blob/master/support/translation/fr) | 0/117 | 0% |
-| [Italian(it)](./../blob/master/support/translation/it) | 0/117 | 0% |
+| [Italian (it)](./../blob/master/support/translation/it) | 0/117 | 0% |
 | [Dutch (nl)](./../blob/master/support/translation/nl) | 0/117 | 0% |
 | [Polish (pl)](./../blob/master/support/translation/pl) | 0/117 | 0% |
 | [Portuguese (pt)](./../blob/master/support/translation/pt) | 0/117 | 0% |
