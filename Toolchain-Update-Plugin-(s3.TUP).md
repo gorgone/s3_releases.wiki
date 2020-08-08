@@ -152,6 +152,6 @@ CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https:
 | **toolchain template copyof** <br> `#toolchain template copyof: owrt_ar71xx_mips_original` | used to link the original template when duplicating templates  | No |
 | **toolchain template cflags** <br> `#toolchain template cflags: -march=armv7-a -mtune=cortex-a9 -mfloat-abi=softfp -mfpu=vfpv3-d16 -DANDROID -D__ANDROID_API__=24 -fpic -fno-addrsig -ffunction-sections -fdata-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -Wno-invalid-command-line-argument -Wno-unused-command-line-argument` | special toolchain compiler flags that are used when building and integrating libraries | No |
 
-These settings must be in the first 6 lines of the toolchain template and are bash comments.
+These settings are bash comments and must be in the first 6 lines of the toolchain template.
 
 [Back to top](#top)
