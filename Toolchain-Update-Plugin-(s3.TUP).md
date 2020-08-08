@@ -34,7 +34,7 @@ Translators are very welcome):
 | Dutch (nl) | 0/117 | 0% |
 | Polish (pl) | 0/117 | 0% |
 | Portuguese (pt) | 0/117 | 0% |
-| Turkish (tr) | 117/117 | 100% |
+| Turkish (tr) | 117/117 | 99% |
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
