@@ -24,18 +24,18 @@ _**`autoconf automake bison bzip2 curl flex g++ gawk gcc git gperf help2man jq l
 ## Localization
 Since version 0.16.0 the plugin use the s3 integrated localization support. The translation status is shown below (
 Translators are very welcome):
-| Language | Keys | Status |
-|---|:-:|:-:|
-| [Bulgarian (bg)](./../blob/master/support/translation/bg) | 0/117 | 0% |
-| [German (de)](./../blob/master/support/translation/de) | 117/117 | 100% |
-| [English (en)](./../blob/master/support/translation/en) | 117/117 | 100% |
-| [Spanish (es)](./../blob/master/support/translation/es) | 0/117 | 0% |
-| [French (fr)](./../blob/master/support/translation/fr) | 0/117 | 0% |
-| [Italian (it)](./../blob/master/support/translation/it) | 0/117 | 0% |
-| [Dutch (nl)](./../blob/master/support/translation/nl) | 0/117 | 0% |
-| [Polish (pl)](./../blob/master/support/translation/pl) | 0/117 | 0% |
-| [Portuguese (pt)](./../blob/master/support/translation/pt) | 0/117 | 0% |
-| [Turkish (tr)](./../blob/master/support/translation/tr) | 117/117 | 99% |
+| Language | Status |
+|---|:-:|
+| [Bulgarian (bg)](./../blob/master/support/translation/bg) | 90% |
+| [German (de)](./../blob/master/support/translation/de) | 100% |
+| [English (en)](./../blob/master/support/translation/en) | 100% |
+| [Spanish (es)](./../blob/master/support/translation/es) | 0% |
+| [French (fr)](./../blob/master/support/translation/fr) | 0% |
+| [Italian (it)](./../blob/master/support/translation/it) | 90% |
+| [Dutch (nl)](./../blob/master/support/translation/nl) | 0% |
+| [Polish (pl)](./../blob/master/support/translation/pl) | 0% |
+| [Portuguese (pt)](./../blob/master/support/translation/pt) | 0% |
+| [Turkish (tr)](./../blob/master/support/translation/tr) | 95% |
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
@@ -79,6 +79,9 @@ Recreates the configuration file plugin_update_toolchain.config.
 * _**`./s3 tcupdate -s`**_ or
 _**`./s3 tcupdate --setup`**_
 (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng, [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng and [Android NDK](https://developer.android.com/ndk/) in the folder support/crosstool/android-ndk.
+* _**`./s3 tcupdate -u`**_ or
+_**`./s3 tcupdate --update_me`**_
+Update check and install latest version of this plugin.
 
 ## Configuration file
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
