@@ -116,7 +116,11 @@ Toolchains based on these templates have already been tested and work for differ
 ## Available Cross Toolchain Templates
 | Template | Type | Description | Components | Template Version | Plugin Version added | Plugin Version updated |
 |---|---|---|---|:-:|:-:|:-:|
-| [android_nougat_arm](./../blob/master/support/crosstool/templates/android_nougat_arm) |ANDK| **`Android 7.0 Nougat STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 24, clang 9.0.8, Linux 4.9.0 | 1 | 0.20.0 ||
+| [android_10_arm](./../blob/master/support/crosstool/templates/android_10_arm) |ANDK| **`Android 10 STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 29, clang 9.0.8, Linux 4.9.0 | 1 | 0.21.1 ||
+| [android_11_arm](./../blob/master/support/crosstool/templates/android_11_arm) |ANDK| **`Android 11 STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 30, clang 9.0.8, Linux 4.9.0 | 1 | 0.21.1 ||
+| [android_nougat_arm](./../blob/master/support/crosstool/templates/android_nougat_arm) |ANDK| **`Android 7.x Nougat STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 24, clang 9.0.8, Linux 4.9.0 | 2 | 0.20.0 | 0.21.1 |
+| [android_oreo_arm](./../blob/master/support/crosstool/templates/android_oreo_arm) |ANDK| **`Android 8.x Oreo STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 26, clang 9.0.8, Linux 4.9.0 | 1 | 0.21.1 ||
+| [android_pie_arm](./../blob/master/support/crosstool/templates/android_pie_arm) |ANDK| **`Android 9.x Pie STBs`** | arm armeabi-v7a 32-bit LE, libc++ API 28, clang 9.0.8, Linux 4.9.0 | 1 | 0.21.1 ||
 | [dream_aarch64](./../blob/master/support/crosstool/templates/dream_aarch64) |CTNG| **`Dreambox ONE\|TWO`** | aarch64 64-bit LE, glibc 2.25, gcc 10.2.0, binutils 2.29, linux 5.5.5 | 5 | 0.7.0 | 0.21.0 |
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 5 | 0.7.0 | 0.21.0 |
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips mips1 32-bit LE, glibc 2.24, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 5 | 0.7.0 | 0.21.0 |
