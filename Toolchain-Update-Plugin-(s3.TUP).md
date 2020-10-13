@@ -29,9 +29,9 @@ Translators are very welcome):
 | [Bulgarian (bg)](./../blob/master/support/translation/bg) | 90% |
 | [German (de)](./../blob/master/support/translation/de) | 100% |
 | [English (en)](./../blob/master/support/translation/en) | 100% |
-| [Spanish (es)](./../blob/master/support/translation/es) | 0% |
+| [Spanish (es)](./../blob/master/support/translation/es) | 100% |
 | [French (fr)](./../blob/master/support/translation/fr) | 0% |
-| [Italian (it)](./../blob/master/support/translation/it) | 90% |
+| [Italian (it)](./../blob/master/support/translation/it) | 100% |
 | [Dutch (nl)](./../blob/master/support/translation/nl) | 0% |
 | [Polish (pl)](./../blob/master/support/translation/pl) | 0% |
 | [Portuguese (pt)](./../blob/master/support/translation/pt) | 0% |
