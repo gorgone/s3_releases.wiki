@@ -87,7 +87,7 @@ Update check and install latest version of this plugin.
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
 
 ## Toolchain Menu
-The toolchains already installed in s3 are listed here. The toolchains created with thos plugin shows the creation time at the end of the description in green letters.
+The toolchains already installed in s3 are listed here. The toolchains created with this plugin shows the creation time at the end of the description in green letters.
 
 ![s3tup toolchain menu](./s3/plugins/images/s3tup_toolchain_menu.png)
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
