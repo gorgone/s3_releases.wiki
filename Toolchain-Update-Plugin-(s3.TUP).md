@@ -27,16 +27,16 @@ Since version 0.16.0 the plugin use the s3 integrated localization support. The 
 Translators are very welcome):
 | Language | Status |
 |---|:-:|
-| [Bulgarian (bg)](./../blob/master/support/translation/bg) | 90% |
+| [Bulgarian (bg)](./../blob/master/support/translation/bg) | 85% |
 | [German (de)](./../blob/master/support/translation/de) | 100% |
 | [English (en)](./../blob/master/support/translation/en) | 100% |
-| [Spanish (es)](./../blob/master/support/translation/es) | 100% |
+| [Spanish (es)](./../blob/master/support/translation/es) | 95% |
 | [French (fr)](./../blob/master/support/translation/fr) | 0% |
-| [Italian (it)](./../blob/master/support/translation/it) | 100% |
+| [Italian (it)](./../blob/master/support/translation/it) | 95% |
 | [Dutch (nl)](./../blob/master/support/translation/nl) | 0% |
 | [Polish (pl)](./../blob/master/support/translation/pl) | 0% |
 | [Portuguese (pt)](./../blob/master/support/translation/pt) | 0% |
-| [Turkish (tr)](./../blob/master/support/translation/tr) | 95% |
+| [Turkish (tr)](./../blob/master/support/translation/tr) | 90% |
 
 ## Start via simplebuild3 menu
 Since version 0.10.0 the plugin can be started up via some s3 menus.
@@ -57,8 +57,8 @@ Opens the menu to select the libraries to be updated / installed in the specifie
 _**`./s3 tcupdate --backup TOOLCHAIN-NAME`**_
 Backup of the specified toolchain. A tar.xz archive is created in the s3 downloads folder, which can be restored via `./s3 tcrepair`.
 * _**`./s3 tcupdate -c TEMPLATE-NAME`**_ or
-_**`./s3 tcupdate --create TEMPLATE-NAME`**_
-Opens the menu for selecting a new toolchain to be created (Cross Toolchain Template Menu). If the name of an existing toolchain template is specified, the toolchain is created immediately without opening the menu.
+_**`./s3 tcupdate --create TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_
+Opens the menu for selecting a new toolchain to be created (Cross Toolchain Template Menu). If one or more existing toolchain template names are specified, the toolchains are created immediately without opening the menu.
 * _**`./s3 tcupdate -cfg VARIABLE-NAME VALUE`**_ or
 _**`./s3 tcupdate --config VARIABLE-NAME VALUE`**_
 Change the value of variables in the configuration file plugin_update_toolchain.config directly. Only variables existing in the configuration file can be changed.
@@ -74,6 +74,13 @@ Opens the system editor for manual editing of the [Android NDK](https://develope
 * _**`./s3 tcupdate -d TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_ or
 _**`./s3 tcupdate --duplicate TOOLCHAIN-NAME NEW-TOOLCHAIN-NAME`**_
 Create a copy of the specified toolchain. A tar.xz archive is created in the s3 downloads folder and restored under the new toolchain name.
+* _**`./s3 tcupdate -l TOOLCHAIN-NAME-1,TOOLCHAIN-NAME-2,TOOLCHAIN-NAME-n`**_ or
+_**`./s3 tcupdate --libs TOOLCHAIN-NAME-1,TOOLCHAIN-NAME-2,TOOLCHAIN-NAME-n`**_
+Creates a formatted list as table with all integrated library keys for each cross toolchain (green means the CURRENT library is up-to-date, magenta means update of the CURRENT library is possible, red means the CURRENT library is newer than the configured NEW library version). If the second parameter is omitted, the list contains all installed cross toolchains.
+* _**`./s3 tcupdate -lv TOOLCHAIN-NAME-1,TOOLCHAIN-NAME-2,TOOLCHAIN-NAME-n`**_ or
+_**`./s3 tcupdate --libs-version TOOLCHAIN-NAME-1,TOOLCHAIN-NAME-2,TOOLCHAIN-NAME-n`**_
+Creates a formatted list as table with all integrated library keys including version information for each cross toolchain (green means the CURRENT library is up-to-date, magenta means update of the CURRENT library is possible, red means the CURRENT library is newer than the configured NEW library version). If the second parameter is omitted, the list contains all installed cross toolchains.
+
 * _**`./s3 tcupdate -r`**_ or
 _**`./s3 tcupdate --reset`**_
 Recreates the configuration file plugin_update_toolchain.config.
