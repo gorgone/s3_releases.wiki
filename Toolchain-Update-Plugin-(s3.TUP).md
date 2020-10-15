@@ -56,7 +56,7 @@ Opens the menu to select the libraries to be updated / installed in the specifie
 * _**`./s3 tcupdate -b TOOLCHAIN-NAME`**_ or 
 _**`./s3 tcupdate --backup TOOLCHAIN-NAME`**_
 Backup of the specified toolchain. A tar.xz archive is created in the s3 downloads folder, which can be restored via `./s3 tcrepair`.
-* _**`./s3 tcupdate -c TEMPLATE-NAME`**_ or
+* _**`./s3 tcupdate -c TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_ or
 _**`./s3 tcupdate --create TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_
 Opens the menu for selecting a new toolchain to be created (Cross Toolchain Template Menu). If one or more existing toolchain template names are specified, the toolchains are created immediately without opening the menu.
 * _**`./s3 tcupdate -cfg VARIABLE-NAME VALUE`**_ or
