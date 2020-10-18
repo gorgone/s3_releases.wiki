@@ -17,6 +17,7 @@
 | **default_use**<br/>`default_use="USE_UTF8 USE_LIBCRYPTO";` | Standard build configuration variables for oscam used by this cross toolchain. |
 | **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";`<br/>_(optional)_ | Extra build configuration variables for oscam used/needed by this cross toolchain. |
 | **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";`<br/>_(optional)_ | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
+| **extra_ld**<br/>`extra_ld="-Wl,-dynamic-linker,/usr/lib/freetz/ld-uClibc.so.0";`<br/>_(optional)_ | Extra linker configuration variables for oscam used/needed by this cross toolchain. |
 | **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
 | **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="/app/data/oscam";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **stapi_allowed**<br/>`stapi_allowed="1";`<br/>_(optional)_ | Indicates (0\|1) whether a STAPI library can be integrated. |
