@@ -133,7 +133,7 @@ Toolchains based on these templates have already been tested and work for differ
 | [dream_arm](./../blob/master/support/crosstool/templates/dream_arm) |CTNG| **`Dreambox DM9x0 UHD`** | arm 32-bit LE, glibc 2.23, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 6 | 0.7.0 | 0.21.1 |
 | [dream_mipsel](./../blob/master/support/crosstool/templates/dream_mipsel) |CTNG| **`Dreambox 500 HD\|52x\|8x0 HD\|70x0 HD`** | mips mips1 32-bit LE, glibc 2.24, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 6 | 0.7.0 | 0.21.1 |
 | [fos_g71x_mips](./../blob/master/support/crosstool/templates/fos_g71x_mips)|CTNG|**`FRITZ!Box 7582\|7581 7.1x`**| mips mips1 32-bit BE, glibc 2.24, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 3 | 0.14.0 | 0.21.1 |
-| [fos_m72x_mips](./../blob/master/support/crosstool/templates/fos_m72x_mips)|FNG|**`FRITZ!Box 7590 and other GRX models 7.2x`**| mips mips32r2 32-bit BE, uClibc 1.0.15, gcc 8.3.0, linux 4.9.198 | 5 | 0.20.2 | 0.22.2 |
+| [fos_m72x_mips](./../blob/master/support/crosstool/templates/fos_m72x_mips)|FNG|**`FRITZ!Box 7590|7490 7.2x`**| mips mips32r2 32-bit BE, uClibc 1.0.15, gcc 8.3.0, linux 4.9.198 | 5 | 0.20.2 | 0.22.2 |
 | [fos_mLAB_mips](./../blob/master/support/crosstool/templates/fos_mLAB_mips)|CTNG|**`FRITZ!Box 7590 Labor`**| mips mips1 32-bit BE, musl 1.1.23, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 4 | 0.13.0 | 0.21.1 |
 | [fos_u69x_mips](./../blob/master/support/crosstool/templates/fos_u69x_mips)|FNG|**`FRITZ!Box 7590\|7490 6.9x`**| mips mips32r2 32-bit BE, uClibc 0.9.33.2, gcc 5.5.0, binutils 2.25, linux 3.10.12 | 2 | 0.13.0 | 0.14.0 |
 | [fos_u71x_arm](./../blob/master/support/crosstool/templates/fos_u71x_arm)|FNG|**`FRITZ!Box 7530\|7520 7.1x`**| arm armv7-a 32-bit LE, uClibc 1.0.14, gcc 5.5.0, binutils 2.25, linux 4.4.60 | 1 | 0.14.0 ||
