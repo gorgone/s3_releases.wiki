@@ -157,7 +157,7 @@ Toolchains based on these templates have already been tested and work for differ
 | [rpi_armv7](./../blob/master/support/crosstool/templates/rpi_armv7) |CTNG| **`Raspberry Pi 2 Model B`** | arm cortex-a7 32-bit LE, glibc 2.31, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 5 | 0.7.0 | 0.21.1 |
 | [rpi_armv8](./../blob/master/support/crosstool/templates/rpi_armv8) |CTNG| **`Raspberry Pi 2 Model B v1.2, 3 Modell A+\|B\|B+, 4 Model B`** | arm cortex-a53 32-bit LE, glibc 2.31, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 5 | 0.7.0 | 0.21.1 |
 | [synology_aarch64](./../blob/master/support/crosstool/templates/synology_aarch64) |CTNG| **`Synology DS418`** | aarch64 64-bit LE, glibc 2.25, gcc 10.2.0, binutils 2.29, linux 5.5.5 | 6 | 0.11.1 | 0.21.1 |
-| [synology_armv7](./../blob/master/support/crosstool/templates/synology_armv7) |CTNG| **`Synology DS216play`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 6 | 0.7.0 | 0.21.1 |
+| [synology_armv7](./../blob/master/support/crosstool/templates/synology_armv7) |CTNG| **`Synology DS216play, ZyXEL NAS326\|NAS520`** | arm armv7-a+fp 32-bit LE, glibc 2.23, gcc 10.2.0, binutils 2.35, linux 5.5.5 | 6 | 0.7.0 | 0.21.1 |
 | [synology_ppc](./../blob/master/support/crosstool/templates/synology_ppc) |CTNG| **`Synology DS213+`** | powerpc 8548 32-bit BE, glibc 2.23, gcc 7.5.0, linux 5.8.9 | 1 | 0.21.1 ||
 | [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm) |CTNG| **`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`** | arm 32-bit LE, glibc 2.23, gcc 10.2.0, binutils 2.35, binutils 2.35, linux 5.5.5 | 6 | 0.7.0 | 0.21.1 |
 
