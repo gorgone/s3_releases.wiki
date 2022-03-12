@@ -164,7 +164,7 @@ Toolchains based on these templates have already been tested and work for differ
 | [synology_ppc](./../blob/master/support/crosstool/templates/synology_ppc)				|CTNG|	**`Synology DS213+`**															| powerpc 8548 32-bit BE, glibc 2.23, gcc 7.5.0, binutils 2.37, linux 5.14.1																		| 4 | 0.21.1 | 0.23.4 |
 | [ubnt_aarch64](./../blob/master/support/crosstool/templates/ubnt_aarch64)				|CTNG|	**`Ubiquiti Networks devices, UDM\|UDM-Pro`**									| aarch64 cortex-a57 64-bit LE, glibc 2.30, gcc 11.2.0, binutils 2.37, linux 5.14.1																	| 4 | 0.23.3 | 0.23.4 |
 | [ubnt_mips64](./../blob/master/support/crosstool/templates/ubnt_mips64)				|CTNG|	**`Ubiquiti Networks devices, USG\|USG-Pro`**									| mips mips64r2 32-bit BE, glibc 2.17, gcc 11.2.0, binutils 2.37, linux 5.14.1																		| 4 | 0.23.3 | 0.23.4 |
-| [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm)				|CTNG|	**`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`**										| arm 32-bit LE, glibc 2.23, gcc 11.2.0, binutils 2.38, linux 5.16.1																				| 9 | 0.7.0  | 0.23.4 |
+| [vuplus4k_arm](./../blob/master/support/crosstool/templates/vuplus4k_arm)				|CTNG|	**`Vu+ Zero\|Uno\|Duo\|Solo\|Ultimo 4K`**										| arm 32-bit LE, glibc 2.23, gcc 11.2.0, binutils 2.38, linux 5.16.1																				| 9 | 0.7.0  | 0.23.5 |
 
 CTNG - [crosstool-NG](https://crosstool-ng.github.io/), FNG - [Freetz-NG](https://freetz-ng.github.io/), ANDK - [Android NDK](https://developer.android.com/ndk/)
 
