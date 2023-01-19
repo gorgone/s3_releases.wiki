@@ -55,12 +55,12 @@ The following functions are available directly via the command line and can be u
 Opens the menu to select an already installed toolchain (Toolchain Menu).
 * _**`./s3 tcupdate TOOLCHAIN-NAME LIBRARY-KEY-1,LIBRARY-KEY-2,LIBRARY-KEY-n`**_
 Opens the menu to select the libraries to be updated / installed in the specified toolchain (Library Update Menu). If one or more library keys are specified, the toolchain is updated immediately without opening the menu.
-* _**`./s3 tcupdate -b TOOLCHAIN-NAME`**_ or 
-_**`./s3 tcupdate --backup TOOLCHAIN-NAME`**_
+* _**`./s3 tcupdate -b TOOLCHAIN-NAME`**_ or _**`./s3 tcupdate --backup TOOLCHAIN-NAME`**_
 Backup of the specified toolchain. A tar.xz archive is created in the s3 downloads folder, which can be restored via `./s3 tcrepair`.
-* _**`./s3 tcupdate -c TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_ or
-_**`./s3 tcupdate --create TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_
-Opens the menu for selecting a new toolchain to be created (Cross Toolchain Template Menu). If one or more existing toolchain template names are specified, the toolchains are created immediately without opening the menu.
+* _**`./s3 tcupdate -c TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_ or _**`./s3 tcupdate --create TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_
+Opens the menu for selecting a new toolchain to be added/created (Cross Toolchain Template Menu). If one or more existing toolchain template names are specified, the toolchains are created immediately without opening the menu.
+* _**`./s3 tcupdate -dl TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_ or _**`./s3 tcupdate --download TEMPLATE-NAME-1,TEMPLATE-NAME-2,TEMPLATE-NAME-n`**_
+Opens the menu for selecting a new toolchain to be added/created (Cross Toolchain Template Menu). If one or more existing toolchain template names are specified, the toolchains are downloaded immediately without opening the menu.
 * _**`./s3 tcupdate -cfg VARIABLE-NAME VALUE`**_ or
 _**`./s3 tcupdate --config VARIABLE-NAME VALUE`**_
 Change the value of variables in the configuration file plugin_update_toolchain.config directly. Only variables existing in the configuration file can be changed.
