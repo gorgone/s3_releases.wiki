@@ -97,29 +97,29 @@ Update check and install latest version of this plugin.
 Many parameters of the plugin can be changed via the configuration file. All parameters are commented in detail in the configuration file. Changes should only be made by experienced Linux users. The configuration file can be reset at any time using _**`./s3 tcupdate -r`**_ or _**`./s3 tcupdate --reset`**_. The current configuration file is saved with a time stamp and a new one is created automatically. Each time the configuration file is reset, this automatic determines the latest versions of the OpenSSL, libusb, PCSC-Lite and zlib libraries. It makes sense to create a new configuration file from time to time in order to get the current versions of the libraries.
 
 ## Toolchain Menu
-The toolchains already installed in s3 are listed here. The toolchains created with this plugin shows the creation time at the end of the description in green letters.
+The toolchains already installed in s3 are listed here. The toolchains created with this plugin shows the creation time at the end of the description in green letters. This menu can be closed by pressing ESC.
 
 ![s3tup toolchain menu](./s3/plugins/images/s3tup_toolchain_menu.png)
 * **`<Update>`** Opens the "Library Update Menu" for the selected toolchain.
-* **`<Back/Exit>`** Closes the "Toolchain Menu" and opens the previous one or exits the plugin.
-* **`<Create>`** Opens the "Cross Toolchain Template Menu".
+* **`<Repair>`** Repairs the selected Toolchain by restoring it from the s3 download folder.
+* **`<Add>`** Opens the "Cross Toolchain Template Menu".
 * **`<Backup>`** A backup copy of the selected toolchain is created as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_.
 
 ## Library Update Menu
-The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected (if an update is possible). The versions are compared in the NEW / CURRENT columns and colorized (green means the CURRENT library is up-to-date, magenta means update of the CURRENT library is possible, red means the CURRENT library is newer than the configured NEW library version).
+The current versions of the libraries (OpenSSL, libusb, PCSC-Lite, zlib) are listed here, which can be updated or installed in the selected toolchain. The selected toolchain is displayed in the menu title. Libraries are automatically recognized and preselected (if an update is possible). The versions are compared in the NEW / CURRENT columns and colorized (green means the CURRENT library is up-to-date, magenta means update of the CURRENT library is possible, red means the CURRENT library is newer than the configured NEW library version). This menu can be closed by pressing ESC.
 
-![s3tup library update menu](./s3/plugins/images/s3tup_library_menu_2.png)
-* **`<Start>`** Starts the process of compiling and installing the libraries in the selected toolchain.
+![s3tup library update menu](./s3/plugins/images/s3tup_library_menu.png)
+* **`<Build>`** Starts the process of compiling and installing the libraries in the selected toolchain.
 * **`<Back/Exit>`** Closes the "Library Update Menu" and opens the previous one or exits the plugin.
 * **`<Info>`** Displays detailed information about the toolchain and configuration of the selected library.
 
 ## Cross Toolchain Template Menu
-Completely new toolchains can be created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) and [Android NDK](https://developer.android.com/ndk/) toolchain generators depending on the listed templates. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) or [Android NDK](https://developer.android.com/ndk/) in order to create new or rebuild existing toolchains for s3. 
+Completely new toolchains can be downloaded or created in this menu. The functionality is provided by the [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) and [Android NDK](https://developer.android.com/ndk/) toolchain generators depending on the listed templates. You can choose from templates for [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) or [Android NDK](https://developer.android.com/ndk/) in order to create new or rebuild existing toolchains for s3. This menu can be closed by pressing ESC.
 Toolchains based on these templates have already been tested and work for different systems. **Please make sure that s3 is not executed as root or via sudo. This is not necessary and involves some security risks!** If there are reasons to run as root, you can force it with the following command: _**`./s3 tcupdate --config "CTNG_BUILD_AS_ROOT" "1"`**_
 
-![s3tup cross toolchain template menu](./s3/plugins/images/s3tup_template_menu_2.png)
-* **`<Start>`** Starts the process of compiling, installing and registering the selected toolchain templates. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling. Once integrated, libraries are automatically reintegrated when an existing toolchain is recreated. This automatism can be deactivated with the command: _**`./s3 tcupdate --config "LIBS_AUTO_INTEGRATE" "0"`**_
-* **`<Back/Exit>`** Closes the "Cross Toolchain Template Menu" and opens the previous one or exits the plugin.
+![s3tup cross toolchain template menu](./s3/plugins/images/s3tup_template_menu.png)
+* **`<Download>`** A prebuild version of the toolchain can be downloaded to save a lot of time. :-)
+* **`<Build>`** Starts the process of compiling, installing and registering the selected toolchain. A backup copy of the created toolchains is taken as a tar.xz archive in the s3 download folder, which can be restored via _**`./s3 tcrepair`**_. **Please pay attention to the note on red colored templates.** They have the **same name** as already installed toolchains and will be **overwritten** when compiling. Once integrated, libraries are automatically reintegrated when an existing toolchain is recreated. This automatism can be deactivated with the command: _**`./s3 tcupdate --config "LIBS_AUTO_INTEGRATE" "0"`**_
 * **`<Setup>`** (Re)Installs the build environment of [crosstool-NG](https://crosstool-ng.github.io/) in the folder support/crosstool/crosstool-ng,  [Freetz-NG](https://freetz-ng.github.io/) in the folder support/crosstool/freetz-ng and [Android NDK](https://developer.android.com/ndk/) in the folder support/crosstool/android-ndk.
 * **`<Edit>`** Opens the menu/editor of [crosstool-NG](https://crosstool-ng.github.io/), [Freetz-NG](https://freetz-ng.github.io/) or [Android NDK](https://developer.android.com/ndk/) for manual editing of the toolchain configuration options (crosstool-NG Menu).
 
