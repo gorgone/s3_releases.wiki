@@ -15,10 +15,10 @@
 | **_androidndkdir**<br/>`_androidndkdir="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain needs the additional environment variable ANDROID_NDK is set when building or not. If _androidndkdir="1", s3 automatically sets the ANDROID_NDK variable to the toolchain directory during the build process. |
 | **_self_build**<br/>`_self_build="1";`<br/>_(optional)_ | Indicates (0\|1) whether the cross toolchain was created on the build computer or not. This variable is automatically set up in the toolchain configuration file, e.g. by the s3TUP plugin after creating a new cross toolchain. |
 | **default_use**<br/>`default_use="USE_UTF8 USE_LIBCRYPTO";` | Standard build configuration variables for oscam used by this cross toolchain. |
-| **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";`<br/>_(optional)_ | Extra build configuration variables for oscam used/needed by this cross toolchain. |
-| **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";`<br/>_(optional)_ | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
-| **extra_ld**<br/>`extra_ld="-Wl,-dynamic-linker,/usr/lib/freetz/ld-uClibc.so.0";`<br/>_(optional)_ | Extra linker configuration variables for oscam used/needed by this cross toolchain. |
-| **extra_c**<br/>`extra_c="-mfpu=vfpv3-d16";`<br/>_(optional)_ | Extra CFLAGS variables for oscam used/needed by this cross toolchain. This sample disables NEON optimization for some specific arm cpus. |
+| **extra_use**<br/>`extra_use="LIB_RT= LIB_PTHREAD=";`<br/>_(optional), USE_STATIC has to be specified to enable use of this variable._ | Extra build configuration variables for oscam used/needed by this cross toolchain. |
+| **extra_cc**<br/>`extra_cc="-march=armv7-a -mtune=cortex-a9";`<br/>_(optional), USE_STATIC has to be specified to enable use of this variable._ | Extra compiler configuration variables for oscam used/needed by this cross toolchain. |
+| **extra_ld**<br/>`extra_ld="-Wl,-dynamic-linker,/usr/lib/freetz/ld-uClibc.so.0";`<br/>_(optional), USE_STATIC has to be specified to enable use of this variable._ | Extra linker configuration variables for oscam used/needed by this cross toolchain. |
+| **extra_c**<br/>`extra_c="-mfpu=vfpv3-d16";`<br/>_(optional), USE_STATIC has to be specified to enable use of this variable._ | Extra CFLAGS variables for oscam used/needed by this cross toolchain. This sample disables NEON optimization for some specific arm cpus. |
 | **_oscamconfdir_default**<br/>`_oscamconfdir_default="/var/tuxbox/config";` | Default configuration directory where oscam expects its configuration files. |
 | **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="/app/data/oscam";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **stapi_allowed**<br/>`stapi_allowed="1";`<br/>_(optional)_ | Indicates (0\|1) whether a STAPI library can be integrated. |
