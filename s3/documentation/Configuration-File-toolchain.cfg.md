@@ -23,6 +23,7 @@
 | **_oscamconfdir_custom**<br/>`_oscamconfdir_custom="/app/data/oscam";` | Custom configuration directory where oscam expects its configuration files. If set, this overwrites _oscamconfdir_default variable. |
 | **stapi_allowed**<br/>`stapi_allowed="1";`<br/>_(optional)_ | Indicates (0\|1) whether a STAPI library can be integrated. |
 | **stapi_lib_custom**<br/>`stapi_lib_custom="";`<br/>_(optional)_ | Specify a custom STAPI library to included in the build process. This library has to be located in support/stapi folder. |
+| **_extract_strip**<br/>`_extract_strip="0";`<br/>_(optional)_ | Strip NUMBER leading components from file names on toolchain extraction with tar (--strip-components=NUMBER). |
 | **_toolchainfilename**<br/>`_toolchainfilename="TUlQUy1UdXhib3gtT0UxLjZfc191X3AudGFyLnh6";` | base64 encoded name of the archive containing the cross toolchain. The archive is downloaded and saved in the in the s3's downloads folder. |
 | **_md5sum**<br/>`_md5sum="09cfbf19e4f4e7c1a2c033dd12a09b4a  Toolchain-MIPS-Tuxbox-OE1.6_s_u_p.tar.xz";` | MD5 sum and name of the cross toolchain archive downloaded and saved in the in the s3's downloads folder. |
 | **_tc_info**<br/>`_tc_info="\n<br/>      !!! Dreambox & VU+ (OE 1.6) !!!\n<br/>     this toolchain is compatible with\n<br/>\n<br/>Dreambox: dm500,dm800,500HD,800HD,800SE,7020HD,<br/>          7025,8000\n<br/>VU+     : Zero,Solo²,SoloSE,SoloSE(V2),Duo,Duo²";` | Extended information about the cross toolchain. This info is displayed in simplebuild menus. |
